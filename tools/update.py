@@ -166,6 +166,41 @@ def reuse_images(products):
     log(f"Bilder: {n} von gleichen Produkten anderer Märkte übernommen")
 
 
+MANUAL_SOURCES = ROOT / "tools" / "bild_quellen.json"   # Produkt-ID -> Bild-URL
+
+
+def manual_images(products):
+    """Bilder aus tools/bild_quellen.json und imageUrl-Angaben in tools/extras.json laden."""
+    sources = {}
+    if MANUAL_SOURCES.exists():
+        sources = {k: v for k, v in json.loads(MANUAL_SOURCES.read_text(encoding="utf-8")).items()
+                   if not k.startswith("_")}
+    if EXTRAS.exists():
+        for e in json.loads(EXTRAS.read_text(encoding="utf-8")):
+            if e.get("imageUrl"):
+                sources[str(e["id"])] = e["imageUrl"]
+    ok = 0
+    for pid, url in sources.items():
+        target = IMG_DIR / f"{pid}.webp"
+        if target.exists():
+            continue
+        try:
+            save_image(http_get(url), target)
+            ok += 1
+        except Exception as e:
+            log(f"  manuelles Bild {pid}: {e}")
+        time.sleep(1)
+    log(f"Bilder: {ok} aus manuellen Quellen geladen")
+
+
+def extra_image_path(e: dict):
+    """Bild für einen Prospekt-Eintrag: eigenes Bild oder das eines baugleichen Produkts."""
+    for pid in (e.get("id"), e.get("imageFrom")):
+        if pid is not None and (IMG_DIR / f"{pid}.webp").exists():
+            return f"bilder/{pid}.webp"
+    return None
+
+
 # ---------------------------------------------------------------- 4. Daten erzeugen
 def write_if_changed(path: Path, text: str) -> bool:
     if path.exists() and path.read_text(encoding="utf-8") == text:
@@ -225,7 +260,12 @@ def write_data(products, shops):
                 if hit["price"] is None and hit["currentSeason"]:
                     hit["price"] = e["price"]
                 continue
-            items.append({k: v for k, v in e.items() if k != "store"} | {"currentSeason": True, "source": "Prospekt"})
+            rec = {k: v for k, v in e.items() if k not in ("store", "imageFrom", "imageUrl")}
+            rec |= {"currentSeason": True, "source": "Prospekt"}
+            img = extra_image_path(e)
+            if img:
+                rec["image"] = img
+            items.append(rec)
         if not items:
             continue
         items.sort(key=lambda r: r["name"].lower())
@@ -288,6 +328,8 @@ def main():
         sys.path.insert(0, str(Path(__file__).parent))
         import hersteller_bilder
         hersteller_bilder.run(products, IMG_DIR, CACHE, log)
+    if not args.offline:
+        manual_images(products)
     reuse_images(products)
     write_data(products, shops)
 

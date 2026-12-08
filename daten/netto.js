@@ -203,7 +203,8 @@
   "price": null,
   "oldPrice": 7.99,
   "currentSeason": false,
-  "regional": true
+  "regional": true,
+  "image": "bilder/859.webp"
  },
  {
   "id": 861,

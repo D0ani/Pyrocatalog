@@ -56,8 +56,26 @@
     products = Object.entries(window.PYRO_DATA || {})
       .flatMap(([store, list]) => list.map((p) => (p.store = store, p)));
     byId = new Map(products.map((p) => [p.id, p]));
-    // Einträge der Einkaufsliste merken sich ihren Markt
-    for (const [id, item] of cart) if (byId.has(id)) item.store = byId.get(id).store;
+    // Einträge der Einkaufsliste merken sich Markt und Preise, damit sie auch nach einem
+    // Daten-Update (Artikel nicht mehr gelistet) erhalten bleiben
+    for (const [id, item] of cart) if (byId.has(id)) snapshot(item, byId.get(id));
+    saveCart();
+  }
+  function snapshot(item, p) {
+    item.store = p.store;
+    item.price = p.price ?? null;
+    item.oldPrice = p.oldPrice ?? null;
+    item.title = p.name;
+  }
+  /* Produkt zu einem Listeneintrag – notfalls aus dem gespeicherten Stand */
+  function cartProduct(id, item) {
+    const p = byId.get(id);
+    if (p) return p;
+    if (!item.store || !storeByKey[item.store]) return null;
+    return {
+      id, name: item.title || item.name, store: item.store, price: item.price ?? null,
+      oldPrice: item.oldPrice ?? null, currentSeason: false, delisted: true
+    };
   }
   const cartStoreOf = (id) => cart.get(id)?.store;
 
@@ -278,7 +296,9 @@
     const p = byId.get(id);
     if (!p) return;
     const cur = cart.get(id);
-    cart.set(id, { q: (cur?.q || 0) + q, name: cur?.name || p.name, store: p.store });
+    const item = { ...cur, q: (cur?.q || 0) + q, name: cur?.name || p.name };
+    snapshot(item, p);
+    cart.set(id, item);
     saveCart(); renderCart();
     $("toastText").textContent = `${q} × ${p.name} hinzugefügt`;
     toast.show();
@@ -287,7 +307,7 @@
   function cartGroups() {
     const g = new Map();
     for (const [id, item] of cart) {
-      const p = byId.get(id);
+      const p = cartProduct(id, item);
       if (!p) continue;
       if (!g.has(p.store)) g.set(p.store, []);
       g.get(p.store).push([id, item, p]);
@@ -344,7 +364,8 @@
           : "Preis folgt";
         if (lp?.old) small.classList.add("price-old-used");
         info.append(strong, small);
-        if (isUnclear(p)) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-question-circle"></i> Unklar'));
+        if (p.delisted) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-archive"></i> Nicht mehr gelistet', "Der Artikel ist im aktuellen Katalog nicht mehr enthalten – gespeicherter Stand"));
+        else if (isUnclear(p)) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-question-circle"></i> Unklar'));
         if (p.regional) info.appendChild(badge("b-regional mt-1 ms-1", '<i class="bi bi-pin-map"></i> Regional'));
         const rm = document.createElement("button");
         rm.className = "btn btn-sm btn-outline-danger align-self-start";
@@ -493,8 +514,22 @@
     });
   }
 
+  /* Liste dauerhaft halten: Browser bitten, die Daten nicht automatisch zu löschen,
+     und Änderungen aus anderen Tabs übernehmen */
+  function keepCartPersistent() {
+    navigator.storage?.persist?.().catch(() => {});
+    window.addEventListener("storage", async (e) => {
+      if (e.key !== SK.cart) return;
+      cart.clear();
+      for (const [k, v] of JSON.parse(e.newValue || "[]")) cart.set(k, v);
+      await ensureData();
+      renderCart();
+    });
+  }
+
   async function init() {
     toast = new bootstrap.Toast($("toast"), { delay: 1800 });
+    keepCartPersistent();
     if (META.updated) {
       $("dataStand").textContent = new Date(META.updated).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" });
     }

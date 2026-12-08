@@ -1,9 +1,9 @@
 [
-  {"store": "aldi-sud", "id": 900000, "name": "Weco Wunderkerzen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null},
-  {"store": "aldi-sud", "id": 900001, "name": "Weco Knallerbsen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null},
+  {"store": "aldi-sud", "id": 900000, "name": "Weco Wunderkerzen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null, "imageFrom": 138},
+  {"store": "aldi-sud", "id": 900001, "name": "Weco Knallerbsen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null, "imageFrom": 635},
   {"store": "aldi-sud", "id": 900002, "name": "Weco Pyro Kiste", "category": "Sortiment", "class": "F1", "maker": "Weco", "price": 4.99, "oldPrice": null},
-  {"store": "aldi-sud", "id": 900003, "name": "Weco Pyro-Superstars", "category": "Sortiment", "class": "F1", "maker": "Weco", "price": 8.99, "oldPrice": null},
-  {"store": "lidl", "id": 900004, "name": "Weco Wunderkerzen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null},
-  {"store": "lidl", "id": 900005, "name": "Weco Bengalische Handfackeln", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 4.99, "oldPrice": null},
-  {"store": "lidl", "id": 900006, "name": "Weco Little Creatures", "category": "Sortiment", "class": "F1", "maker": "Weco", "price": 4.99, "oldPrice": null}
+  {"store": "aldi-sud", "id": 900003, "name": "Weco Pyro-Superstars", "category": "Sortiment", "class": "F1", "maker": "Weco", "price": 8.99, "oldPrice": null, "imageUrl": "https://www.feuerwerksvitrine.de/imagetypes/shop-lg/img_4800.jpg"},
+  {"store": "lidl", "id": 900004, "name": "Weco Wunderkerzen", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 1.99, "oldPrice": null, "imageFrom": 138},
+  {"store": "lidl", "id": 900005, "name": "Weco Bengalische Handfackeln", "category": "Sonstiges", "class": "F1", "maker": "Weco", "price": 4.99, "oldPrice": null, "imageFrom": 1112},
+  {"store": "lidl", "id": 900006, "name": "Weco Little Creatures", "category": "Sortiment", "class": "F1", "maker": "Weco", "price": 4.99, "oldPrice": null, "imageUrl": "https://www.feuerwerksvitrine.de/imagetypes/shop-lg/img_6001_1.jpg"}
 ]

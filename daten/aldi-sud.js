@@ -407,7 +407,8 @@
   "price": 1.99,
   "oldPrice": null,
   "currentSeason": true,
-  "source": "Prospekt"
+  "source": "Prospekt",
+  "image": "bilder/635.webp"
  },
  {
   "id": 900002,
@@ -429,7 +430,8 @@
   "price": 8.99,
   "oldPrice": null,
   "currentSeason": true,
-  "source": "Prospekt"
+  "source": "Prospekt",
+  "image": "bilder/900003.webp"
  },
  {
   "id": 900000,
@@ -440,7 +442,8 @@
   "price": 1.99,
   "oldPrice": null,
   "currentSeason": true,
-  "source": "Prospekt"
+  "source": "Prospekt",
+  "image": "bilder/138.webp"
  },
  {
   "id": 1222,
