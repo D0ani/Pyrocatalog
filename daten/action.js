@@ -1,0 +1,118 @@
+// Automatisch erzeugt von tools/update.py – nicht von Hand bearbeiten.
+(window.PYRO_DATA = window.PYRO_DATA || {})["action"] = [
+ {
+  "id": 1148,
+  "name": "Night Agent",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 27.98,
+  "currentSeason": false,
+  "shots": 100,
+  "caliber": "20",
+  "duration": "50",
+  "imageVersion": 1,
+  "image": "bilder/1148.webp"
+ },
+ {
+  "id": 1147,
+  "name": "Premium Sky Rockets",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 9.98,
+  "currentSeason": false
+ },
+ {
+  "id": 1143,
+  "name": "Rattle Bombs",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 2.95,
+  "currentSeason": false,
+  "imageVersion": 1,
+  "image": "bilder/1143.webp"
+ },
+ {
+  "id": 1144,
+  "name": "Silvester Pyro Familypack",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 6.98,
+  "currentSeason": false
+ },
+ {
+  "id": 1142,
+  "name": "Stormbreaker",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 19.92,
+  "currentSeason": false,
+  "shots": 25,
+  "caliber": "30",
+  "duration": "28",
+  "imageVersion": 1,
+  "image": "bilder/1142.webp"
+ },
+ {
+  "id": 1149,
+  "name": "Supreme Pyro Showbox",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 89.99,
+  "currentSeason": false,
+  "shots": 160,
+  "caliber": "20",
+  "duration": "80",
+  "imageVersion": 1,
+  "image": "bilder/1149.webp"
+ },
+ {
+  "id": 1141,
+  "name": "Thunder Kings 15",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 5.88,
+  "currentSeason": false,
+  "imageVersion": 1,
+  "image": "bilder/1141.webp"
+ },
+ {
+  "id": 1145,
+  "name": "Tipsy Tarantula",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 8.95,
+  "currentSeason": false,
+  "shots": 24,
+  "duration": "24",
+  "imageVersion": 1,
+  "image": "bilder/1145.webp"
+ },
+ {
+  "id": 1146,
+  "name": "Ultimate Banger Pack",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": null,
+  "oldPrice": 7.77,
+  "currentSeason": false,
+  "imageVersion": 1,
+  "image": "bilder/1146.webp"
+ }
+];
