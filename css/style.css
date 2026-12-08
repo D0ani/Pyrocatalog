@@ -102,6 +102,10 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;op
  #printArea .r{text-align:right;white-space:nowrap}
  #printArea small{display:block;color:#555;font-size:8.5pt}
  #printArea .ptotal{text-align:right;font-weight:700;margin:6px 0 0}
+ #printArea .pgrand{font-size:14pt;border-top:2px solid #000;padding-top:6px;margin-top:18px}
+ #printArea .pnote{text-align:right;color:#555;font-size:9pt;margin:4px 0 0}
 }
 
 .qty-input{width:64px}
+
+.price-old-used{color:#e9a6c2!important}

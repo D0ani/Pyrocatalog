@@ -295,19 +295,30 @@
     return STORES.filter((s) => g.has(s.key)).map((s) => [s, g.get(s.key)]);
   }
 
-  function sumOf(entries) {
-    let total = 0, open = 0, oldEst = 0;
-    for (const [, it, p] of entries) {
-      if (p.price != null) total += p.price * it.q;
-      else { open++; if (p.oldPrice != null) oldEst += p.oldPrice * it.q; }
-    }
-    return { total, open, oldEst };
+  /* Preis für die Einkaufsliste: aktueller Preis, sonst der alte Preis (als „alt“ markiert) */
+  function listPrice(p) {
+    if (p.price != null) return { value: p.price, old: false };
+    if (p.oldPrice != null) return { value: p.oldPrice, old: true };
+    return null;
   }
+  const priceText = (lp, factor = 1) => lp ? fmt(lp.value * factor) + (lp.old ? " (alt)" : "") : "Preis folgt";
+
+  function sumOf(entries) {
+    let total = 0, open = 0, oldCount = 0;
+    for (const [, it, p] of entries) {
+      const lp = listPrice(p);
+      if (!lp) { open++; continue; }
+      total += lp.value * it.q;
+      if (lp.old) oldCount++;
+    }
+    return { total, open, oldCount };
+  }
+  const sumText = (s) => fmt(s.total) + (s.oldCount ? " (inkl. alter Preise)" : "");
 
   function renderCart() {
     const body = $("cartBody");
     body.replaceChildren();
-    let count = 0, total = 0, open = 0, oldEst = 0;
+    let count = 0, total = 0, open = 0, oldCount = 0;
     if (!cart.size) body.innerHTML = '<p class="text-body-secondary">Deine Einkaufsliste ist leer.</p>';
 
     for (const [store, entries] of cartGroups()) {
@@ -327,8 +338,11 @@
         strong.textContent = `${it.q} × ${it.name}`;
         const small = document.createElement("div");
         small.className = "small text-body-secondary";
-        small.textContent = (p.price != null ? fmt(p.price) + " / Stück" : "Preis folgt") +
-          (p.oldPrice != null ? ` · ${fmt(p.oldPrice)} (alt)` : "");
+        const lp = listPrice(p);
+        small.textContent = lp
+          ? priceText(lp) + " / Stück" + (!lp.old && p.oldPrice != null ? ` · vorher ${fmt(p.oldPrice)}` : "")
+          : "Preis folgt";
+        if (lp?.old) small.classList.add("price-old-used");
         info.append(strong, small);
         if (isUnclear(p)) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-question-circle"></i> Unklar'));
         if (p.regional) info.appendChild(badge("b-regional mt-1 ms-1", '<i class="bi bi-pin-map"></i> Regional'));
@@ -363,19 +377,20 @@
         ul.appendChild(li);
       }
       const s = sumOf(entries);
-      total += s.total; open += s.open; oldEst += s.oldEst;
+      total += s.total; open += s.open; oldCount += s.oldCount;
       const sum = document.createElement("div");
       sum.className = "d-flex justify-content-between fw-semibold small";
       const l = document.createElement("span"); l.textContent = "Summe " + store.name;
-      const r = document.createElement("span"); r.textContent = fmt(s.total);
+      const r = document.createElement("span"); r.textContent = sumText(s);
       sum.append(l, r);
       body.append(h, ul, sum);
     }
     $("cartCount").textContent = count;
     $("cartTotal").textContent = fmt(total);
-    $("cartNote").textContent = open
-      ? `${open} Artikel ohne aktuellen Preis nicht enthalten` + (oldEst ? ` (nach alten Preisen ca. ${fmt(oldEst)} mehr).` : ".")
-      : "";
+    $("cartNote").textContent = [
+      oldCount && `${oldCount} Artikel mit altem Preis (alt) eingerechnet.`,
+      open && `${open} Artikel ganz ohne Preis nicht enthalten.`
+    ].filter(Boolean).join(" ");
   }
 
   /* ---------- Drucken ---------- */
@@ -400,14 +415,27 @@
         const flags = [isUnclear(p) && "unklar", p.regional && "nur regional"].filter(Boolean);
         if (flags.length) { const s = document.createElement("small"); s.textContent = flags.join(", "); c1.appendChild(s); }
         const c2 = r.insertCell(); c2.className = "r"; c2.textContent = it.q + " ×";
-        const c3 = r.insertCell(); c3.className = "r"; c3.textContent = p.price != null ? fmt(p.price) : "Preis folgt";
-        if (p.oldPrice != null) { const s = document.createElement("small"); s.textContent = fmt(p.oldPrice) + " (alt)"; c3.appendChild(s); }
-        const c4 = r.insertCell(); c4.className = "r"; c4.textContent = p.price != null ? fmt(p.price * it.q) : "–";
+        const lp = listPrice(p);
+        const c3 = r.insertCell(); c3.className = "r"; c3.textContent = priceText(lp);
+        const c4 = r.insertCell(); c4.className = "r"; c4.textContent = lp ? priceText(lp, it.q) : "–";
       }
       const tot = document.createElement("p");
       tot.className = "ptotal";
-      tot.textContent = `Summe ${store.name}: ${fmt(sumOf(entries).total)}`;
+      tot.textContent = `Summe ${store.name}: ${sumText(sumOf(entries))}`;
       a.append(h2, t, tot);
+    }
+    const all = cartGroups().map(([, e]) => sumOf(e))
+      .reduce((x, s) => ({ total: x.total + s.total, open: x.open + s.open, oldCount: x.oldCount + s.oldCount }), { total: 0, open: 0, oldCount: 0 });
+    const g = document.createElement("p");
+    g.className = "ptotal pgrand";
+    g.textContent = `Gesamt: ${sumText(all)}`;
+    a.appendChild(g);
+    if (all.oldCount || all.open) {
+      const n = document.createElement("p");
+      n.className = "pnote";
+      n.textContent = [all.oldCount && "(alt) = Preis aus dem Vorjahr, der aktuelle Preis ist noch nicht bekannt.",
+        all.open && "Artikel ganz ohne Preis sind nicht enthalten."].filter(Boolean).join(" ");
+      a.appendChild(n);
     }
   }
 
