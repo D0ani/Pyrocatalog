@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-08T12:36Z",
+ "updated": "2026-12-08T13:17Z",
  "stores": [
   {
    "key": "lidl",

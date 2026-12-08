@@ -11,7 +11,8 @@
   "currentSeason": true,
   "shots": 48,
   "duration": "120",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/610.webp"
  },
  {
   "id": 1245,
@@ -54,7 +55,8 @@
   "shots": 128,
   "caliber": "20",
   "duration": "94",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/609.webp"
  },
  {
   "id": 1239,
@@ -141,7 +143,8 @@
   "shots": 100,
   "caliber": "11",
   "duration": "30",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/611.webp"
  },
  {
   "id": 615,
@@ -154,7 +157,8 @@
   "currentSeason": true,
   "shots": 25,
   "duration": "19",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/615.webp"
  },
  {
   "id": 607,
@@ -168,7 +172,8 @@
   "shots": 144,
   "caliber": "25",
   "duration": "90",
-  "imageVersion": 1796589493043
+  "imageVersion": 1796589493043,
+  "image": "bilder/607.webp"
  },
  {
   "id": 1234,
@@ -223,7 +228,8 @@
   "shots": 36,
   "caliber": "20",
   "duration": "30",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/605.webp"
  },
  {
   "id": 1249,
@@ -260,7 +266,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "184",
-  "imageVersion": 1796589197270
+  "imageVersion": 1796589197270,
+  "image": "bilder/616.webp"
  },
  {
   "id": 1235,
@@ -369,7 +376,8 @@
   "shots": 72,
   "caliber": "20",
   "duration": "87",
-  "imageVersion": 1796589567212
+  "imageVersion": 1796589567212,
+  "image": "bilder/604.webp"
  },
  {
   "id": 612,
@@ -383,7 +391,8 @@
   "shots": 19,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796589324672
+  "imageVersion": 1796589324672,
+  "image": "bilder/612.webp"
  },
  {
   "id": 1359,
@@ -396,7 +405,8 @@
   "currentSeason": true,
   "shots": 9,
   "caliber": "16",
-  "imageVersion": 1796240892257
+  "imageVersion": 1796240892257,
+  "image": "bilder/1359.webp"
  },
  {
   "id": 1250,
@@ -535,7 +545,8 @@
   "shots": 25,
   "caliber": "20",
   "duration": "15",
-  "imageVersion": 1796589429482
+  "imageVersion": 1796589429482,
+  "image": "bilder/608.webp"
  },
  {
   "id": 618,

@@ -420,7 +420,8 @@
   "currentSeason": false,
   "caliber": "18",
   "duration": "3",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/885.webp"
  },
  {
   "id": 895,

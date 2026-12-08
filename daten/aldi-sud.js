@@ -13,7 +13,8 @@
   "caliber": "14",
   "duration": "20",
   "regional": true,
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/579.webp"
  },
  {
   "id": 94,
@@ -25,7 +26,8 @@
   "oldPrice": 19.99,
   "currentSeason": true,
   "shots": 9,
-  "imageVersion": 1796587374360
+  "imageVersion": 1796587374360,
+  "image": "bilder/94.webp"
  },
  {
   "id": 1223,
@@ -53,7 +55,8 @@
   "shots": 46,
   "caliber": "14",
   "duration": "30",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/580.webp"
  },
  {
   "id": 95,
@@ -65,7 +68,8 @@
   "oldPrice": 3.99,
   "currentSeason": true,
   "caliber": "20",
-  "imageVersion": 1796587488337
+  "imageVersion": 1796587488337,
+  "image": "bilder/95.webp"
  },
  {
   "id": 87,
@@ -79,7 +83,8 @@
   "shots": 139,
   "duration": "70",
   "regional": true,
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/87.webp"
  },
  {
   "id": 1217,
@@ -122,7 +127,8 @@
   "oldPrice": 3.99,
   "currentSeason": true,
   "duration": "50",
-  "imageVersion": 1796586727867
+  "imageVersion": 1796586727867,
+  "image": "bilder/88.webp"
  },
  {
   "id": 578,
@@ -136,7 +142,8 @@
   "shots": 16,
   "caliber": "14",
   "duration": "20",
-  "imageVersion": 1796587535694
+  "imageVersion": 1796587535694,
+  "image": "bilder/578.webp"
  },
  {
   "id": 583,
@@ -150,7 +157,8 @@
   "shots": 31,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796587615464
+  "imageVersion": 1796587615464,
+  "image": "bilder/583.webp"
  },
  {
   "id": 91,
@@ -161,7 +169,8 @@
   "price": null,
   "oldPrice": 12.99,
   "currentSeason": true,
-  "imageVersion": 1796587132833
+  "imageVersion": 1796587132833,
+  "image": "bilder/91.webp"
  },
  {
   "id": 89,
@@ -173,7 +182,8 @@
   "oldPrice": 6.99,
   "currentSeason": true,
   "duration": "50",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/89.webp"
  },
  {
   "id": 82,
@@ -188,7 +198,8 @@
   "caliber": "25",
   "duration": "60",
   "regional": true,
-  "imageVersion": 1796585881176
+  "imageVersion": 1796585881176,
+  "image": "bilder/82.webp"
  },
  {
   "id": 586,
@@ -199,7 +210,8 @@
   "price": null,
   "oldPrice": 19.99,
   "currentSeason": true,
-  "imageVersion": 1796587704941
+  "imageVersion": 1796587704941,
+  "image": "bilder/586.webp"
  },
  {
   "id": 73,
@@ -213,7 +225,8 @@
   "shots": 72,
   "caliber": "13",
   "duration": "60",
-  "imageVersion": 1
+  "imageVersion": 1,
+  "image": "bilder/73.webp"
  },
  {
   "id": 1221,
@@ -243,7 +256,8 @@
   "shots": 16,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796585598224
+  "imageVersion": 1796585598224,
+  "image": "bilder/72.webp"
  },
  {
   "id": 1218,
@@ -269,7 +283,8 @@
   "price": null,
   "oldPrice": 12.99,
   "currentSeason": true,
-  "imageVersion": 1796587781922
+  "imageVersion": 1796587781922,
+  "image": "bilder/589.webp"
  },
  {
   "id": 1219,
@@ -295,7 +310,8 @@
   "shots": 53,
   "caliber": "25",
   "duration": "50",
-  "imageVersion": 1796585825480
+  "imageVersion": 1796585825480,
+  "image": "bilder/81.webp"
  },
  {
   "id": 587,
@@ -320,7 +336,8 @@
   "currentSeason": true,
   "shots": 152,
   "duration": "130",
-  "imageVersion": 1796585983121
+  "imageVersion": 1796585983121,
+  "image": "bilder/86.webp"
  },
  {
   "id": 76,
@@ -334,7 +351,8 @@
   "shots": 85,
   "caliber": "15",
   "duration": "35",
-  "imageVersion": 1796585729711
+  "imageVersion": 1796585729711,
+  "image": "bilder/76.webp"
  },
  {
   "id": 585,
@@ -348,7 +366,8 @@
   "shots": 158,
   "caliber": "20",
   "duration": "80",
-  "imageVersion": 1796587669551
+  "imageVersion": 1796587669551,
+  "image": "bilder/585.webp"
  },
  {
   "id": 1220,
@@ -376,7 +395,8 @@
   "currentSeason": true,
   "shots": 131,
   "duration": "110",
-  "imageVersion": 1796585918954
+  "imageVersion": 1796585918954,
+  "image": "bilder/83.webp"
  },
  {
   "id": 900001,
