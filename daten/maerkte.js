@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-08T13:57Z",
+ "updated": "2026-12-09T19:06Z",
  "stores": [
   {
    "key": "lidl",
@@ -79,7 +79,7 @@ window.PYRO_META = {
    "name": "Sonderpreis Baumarkt",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 43
+   "count": 26
   },
   {
    "key": "wreesmann",

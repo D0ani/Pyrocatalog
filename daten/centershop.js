@@ -1330,7 +1330,7 @@
   "caliber": "20",
   "duration": "26",
   "regional": true,
-  "imageVersion": 1,
+  "imageVersion": 1796816008797,
   "image": "bilder/142.webp"
  },
  {
@@ -1862,7 +1862,8 @@
   "oldPrice": 7.99,
   "currentSeason": false,
   "caliber": "30",
-  "imageVersion": 1,
+  "duration": "5",
+  "imageVersion": 1796815713661,
   "image": "bilder/248.webp"
  },
  {

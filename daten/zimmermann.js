@@ -1035,7 +1035,8 @@
   "oldPrice": 14.99,
   "currentSeason": false,
   "caliber": "30",
-  "imageVersion": 1,
+  "duration": "5",
+  "imageVersion": 1796815707859,
   "image": "bilder/988.webp"
  },
  {

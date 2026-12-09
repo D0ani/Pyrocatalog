@@ -162,7 +162,7 @@
   "price": null,
   "oldPrice": 2.99,
   "currentSeason": false,
-  "imageVersion": 1,
+  "imageVersion": 1796815480658,
   "image": "bilder/796.webp"
  },
  {
