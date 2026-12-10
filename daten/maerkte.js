@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-09T19:06Z",
+ "updated": "2026-12-10T21:01Z",
  "stores": [
   {
    "key": "lidl",
@@ -14,9 +14,9 @@ window.PYRO_META = {
   {
    "key": "aldi-nord",
    "name": "Aldi Nord",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 37
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 30
   },
   {
    "key": "aldi-sud",
@@ -44,7 +44,7 @@ window.PYRO_META = {
    "name": "Thomas Philipps",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 16
+   "count": 59
   },
   {
    "key": "kaufland",
@@ -63,8 +63,8 @@ window.PYRO_META = {
   {
    "key": "norma",
    "name": "Norma",
-   "season": "2025/26",
-   "currentSeason": false,
+   "season": "2026/27",
+   "currentSeason": true,
    "count": 61
   },
   {
@@ -131,6 +131,13 @@ window.PYRO_META = {
    "count": 56
   },
   {
+   "key": "mac-geiz",
+   "name": "Mac Geiz",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 19
+  },
+  {
    "key": "globus-baumarkt",
    "name": "Globus Baumarkt",
    "season": "2026/27",
@@ -154,9 +161,9 @@ window.PYRO_META = {
   {
    "key": "muller",
    "name": "Müller",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 16
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 12
   },
   {
    "key": "action",

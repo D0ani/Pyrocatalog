@@ -502,7 +502,7 @@
   "price": null,
   "oldPrice": 9.99,
   "currentSeason": false,
-  "imageVersion": 1,
+  "imageVersion": 1796846512020,
   "image": "bilder/632.webp"
  },
  {

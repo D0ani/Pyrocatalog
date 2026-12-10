@@ -40,7 +40,7 @@
   "shots": 9,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1,
+  "imageVersion": 1796911058533,
   "image": "bilder/919.webp"
  },
  {
