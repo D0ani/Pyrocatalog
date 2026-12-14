@@ -77,20 +77,30 @@ def num(v):
 def fetch(offline: bool):
     CACHE.mkdir(parents=True, exist_ok=True)
     pf, sf = CACHE / "products.json", CACHE / "shops.json"
+    api_ok = offline
     if not offline:
         try:
-            products = json.loads(http_get(f"{API}/products?active=1&country=DE&shop="))
-            shops = json.loads(http_get(f"{API}/shops?active=true"))
+            raw_p = http_get(f"{API}/products?active=1&country=DE&shop=")
+            raw_s = http_get(f"{API}/shops?active=true")
+            for raw in (raw_p, raw_s):
+                if raw.lstrip()[:1] not in (b"[", b"{"):
+                    title = re.search(rb"<title>(.*?)</title>", raw, re.S)
+                    raise ValueError("HTML statt JSON – vermutlich Bot-Schutz der Seite"
+                                     + (f" ({title.group(1).decode(errors='replace').strip()})" if title else ""))
+            products, shops = json.loads(raw_p), json.loads(raw_s)
             if not isinstance(products, list) or len(products) < 100:
                 raise ValueError(f"unerwartete Antwort ({type(products).__name__})")
             pf.write_text(json.dumps(products, ensure_ascii=False), encoding="utf-8")
             sf.write_text(json.dumps(shops, ensure_ascii=False), encoding="utf-8")
             log(f"API: {len(products)} Produkte, {len(shops)} Märkte geladen")
+            api_ok = True
         except Exception as e:  # Cache weiterverwenden
-            log(f"API nicht erreichbar ({e}) – nutze Cache")
+            log(f"FEHLER: API nicht nutzbar ({e}) – nutze Cache")
     if not pf.exists() or not sf.exists():
-        log("Keine Daten und kein Cache vorhanden – nichts zu tun.")
-        sys.exit(0)
+        log("FEHLER: Keine Daten und kein Cache vorhanden – Abbruch.")
+        sys.exit(1)  # Workflow soll rot werden statt still "erfolgreich" zu sein
+    if not api_ok:
+        log("WARNUNG: Daten stammen aus dem Cache, nicht aktuell von der API.")
     products = json.loads(pf.read_text(encoding="utf-8"))
     shops = json.loads(sf.read_text(encoding="utf-8"))
     products = [p for p in products if p.get("country") == "DE" and p.get("active")]
