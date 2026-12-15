@@ -317,6 +317,19 @@
   "image": "bilder/1518.webp"
  },
  {
+  "id": 621,
+  "name": "Thunder Kong Premium Pack",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 4.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "25",
+  "imageVersion": 1797281777090,
+  "image": "bilder/621.webp"
+ },
+ {
   "id": 613,
   "name": "Tiroler",
   "category": "Fontäne",
@@ -326,7 +339,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "22",
-  "imageVersion": 1796815356979,
+  "imageVersion": 1797154634411,
   "image": "bilder/613.webp"
  },
  {
@@ -371,5 +384,21 @@
   "duration": "115",
   "imageVersion": 1796816092399,
   "image": "bilder/603.webp"
+ },
+ {
+  "id": 1237,
+  "name": "Zorro",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 33.33,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 26,
+  "caliber": "30",
+  "duration": "34",
+  "isNew": true,
+  "imageVersion": 1797281713779,
+  "image": "bilder/1237.webp"
  }
 ];

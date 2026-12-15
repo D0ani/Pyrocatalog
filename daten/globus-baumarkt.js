@@ -147,7 +147,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "55",
-  "imageVersion": 1796584684116,
+  "imageVersion": 1797065541851,
   "image": "bilder/1380.webp"
  },
  {
@@ -360,7 +360,7 @@
   "price": 5.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796585009526,
+  "imageVersion": 1796990120414,
   "image": "bilder/1372.webp"
  },
  {

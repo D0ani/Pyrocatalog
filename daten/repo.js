@@ -6,13 +6,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Pyroland",
-  "price": 4.44,
+  "price": 3.33,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 9,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796911053632,
+  "imageVersion": 1797268931555,
   "image": "bilder/1426.webp"
  },
  {
@@ -24,7 +24,7 @@
   "price": 15.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796657024015,
+  "imageVersion": 1797268563398,
   "image": "bilder/1439.webp"
  },
  {
@@ -39,8 +39,20 @@
   "shots": 13,
   "caliber": "30",
   "duration": "35",
-  "imageVersion": 1796655708495,
+  "imageVersion": 1797269178776,
   "image": "bilder/1427.webp"
+ },
+ {
+  "id": 2188,
+  "name": "Broken Arrow",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "imageVersion": 1797268216480
  },
  {
   "id": 1438,
@@ -51,7 +63,7 @@
   "price": 8.88,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796656783414,
+  "imageVersion": 1797269086832,
   "image": "bilder/1438.webp"
  },
  {
@@ -60,10 +72,10 @@
   "category": "Knallkörper",
   "class": "F2",
   "maker": "Pyroland",
-  "price": 2.99,
+  "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796657533575,
+  "imageVersion": 1797267926196,
   "image": "bilder/1441.webp"
  },
  {
@@ -72,13 +84,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Riakeo",
-  "price": 29.99,
+  "price": 24.95,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 20,
   "caliber": "30",
   "duration": "35",
-  "imageVersion": 1796655779874,
+  "imageVersion": 1797268111535,
   "image": "bilder/1428.webp"
  },
  {
@@ -93,8 +105,36 @@
   "shots": 36,
   "caliber": "25",
   "duration": "19",
-  "imageVersion": 1796655913730,
+  "imageVersion": 1797268078240,
   "image": "bilder/1429.webp"
+ },
+ {
+  "id": 2197,
+  "name": "Dragon Dust Willows",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 19.95,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "30",
+  "duration": "30",
+  "isNew": true,
+  "imageVersion": 1797269375981
+ },
+ {
+  "id": 2191,
+  "name": "Dreiste Drossel",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 1.49,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "10",
+  "isNew": true,
+  "imageVersion": 1797268633975
  },
  {
   "id": 1430,
@@ -108,8 +148,22 @@
   "shots": 16,
   "caliber": "25",
   "duration": "25",
-  "imageVersion": 1796655978188,
+  "imageVersion": 1797268793417,
   "image": "bilder/1430.webp"
+ },
+ {
+  "id": 2187,
+  "name": "Eisgold",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 20,
+  "duration": "20",
+  "isNew": true,
+  "imageVersion": 1797268221065
  },
  {
   "id": 1442,
@@ -120,20 +174,23 @@
   "price": 24.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796657660425,
+  "imageVersion": 1797269169424,
   "image": "bilder/1442.webp"
  },
  {
-  "id": 1445,
-  "name": "Fire of Onna",
-  "category": "Fontäne",
+  "id": 2193,
+  "name": "Forest",
+  "category": "Batterie",
   "class": "F2",
   "maker": "Pyroland",
-  "price": 2.99,
+  "price": 14.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796657968780,
-  "image": "bilder/1445.webp"
+  "shots": 25,
+  "caliber": "20",
+  "duration": "35",
+  "isNew": true,
+  "imageVersion": 1797268888770
  },
  {
   "id": 1431,
@@ -147,7 +204,7 @@
   "shots": 9,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796656049432,
+  "imageVersion": 1797268942212,
   "image": "bilder/1431.webp"
  },
  {
@@ -160,8 +217,38 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "60",
-  "imageVersion": 1796657863904,
+  "imageVersion": 1797268966097,
   "image": "bilder/1444.webp"
+ },
+ {
+  "id": 2194,
+  "name": "Hanabi Ghost",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 16.95,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 12,
+  "caliber": "30",
+  "duration": "20",
+  "isNew": true,
+  "imageVersion": 1797268913468
+ },
+ {
+  "id": 2196,
+  "name": "Hexenblitz",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 17.95,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 13,
+  "caliber": "30",
+  "duration": "35",
+  "isNew": true,
+  "imageVersion": 1797274057686
  },
  {
   "id": 1432,
@@ -175,7 +262,7 @@
   "shots": 13,
   "caliber": "30",
   "duration": "35",
-  "imageVersion": 1796656138580,
+  "imageVersion": 1797269278704,
   "image": "bilder/1432.webp"
  },
  {
@@ -187,7 +274,7 @@
   "price": 14.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796656681307,
+  "imageVersion": 1797269109732,
   "image": "bilder/1437.webp"
  },
  {
@@ -202,8 +289,22 @@
   "shots": 9,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796656230086,
+  "imageVersion": 1797268950271,
   "image": "bilder/1433.webp"
+ },
+ {
+  "id": 2189,
+  "name": "Klingel Bells",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 6.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "25",
+  "duration": "5",
+  "isNew": true,
+  "imageVersion": 1797268406983
  },
  {
   "id": 1425,
@@ -217,8 +318,33 @@
   "shots": 144,
   "caliber": "25",
   "duration": "80",
-  "imageVersion": 1796655666287,
+  "imageVersion": 1797267949837,
   "image": "bilder/1425.webp"
+ },
+ {
+  "id": 2190,
+  "name": "Pyro Crew",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "imageVersion": 1797268546815
+ },
+ {
+  "id": 2195,
+  "name": "Queen of Welding",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "35",
+  "isNew": true,
+  "imageVersion": 1797269079205
  },
  {
   "id": 1443,
@@ -230,7 +356,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "shots": 20,
-  "imageVersion": 1796657816549,
+  "imageVersion": 1797269100925,
   "image": "bilder/1443.webp"
  },
  {
@@ -242,7 +368,18 @@
   "price": 19.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796657132599,
+  "imageVersion": 1797269156777,
   "image": "bilder/1440.webp"
+ },
+ {
+  "id": 2192,
+  "name": "Zombie Outbreak",
+  "category": "Knallkörper",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 3.49,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797268782211
  }
 ];

@@ -74,20 +74,42 @@ def num(v):
 
 
 # ---------------------------------------------------------------- 1. Daten holen
+def get_json(url: str):
+    raw = http_get(url)
+    if raw.lstrip()[:1] not in (b"[", b"{"):
+        title = re.search(rb"<title>(.*?)</title>", raw, re.S)
+        raise ValueError("HTML statt JSON – vermutlich Bot-Schutz der Seite"
+                         + (f" ({title.group(1).decode(errors='replace').strip()})" if title else ""))
+    return json.loads(raw)
+
+
+def fetch_products() -> list:
+    """Alle Produkte holen. Die API liefert seit 12/2026 Seiten à 100 ({items, total, page, limit})."""
+    base = f"{API}/products?active=1&country=DE&shop="
+    first = get_json(base)
+    if isinstance(first, list):  # altes Format: alles auf einmal
+        return first
+    items, total, page = list(first["items"]), int(first["total"]), 1
+    while len(items) < total:
+        page += 1
+        time.sleep(1)
+        batch = get_json(f"{base}&page={page}")["items"]
+        if not batch:
+            break
+        items.extend(batch)
+    if len(items) < total:
+        raise ValueError(f"nur {len(items)} von {total} Produkten geladen")
+    return items
+
+
 def fetch(offline: bool):
     CACHE.mkdir(parents=True, exist_ok=True)
     pf, sf = CACHE / "products.json", CACHE / "shops.json"
     api_ok = offline
     if not offline:
         try:
-            raw_p = http_get(f"{API}/products?active=1&country=DE&shop=")
-            raw_s = http_get(f"{API}/shops?active=true")
-            for raw in (raw_p, raw_s):
-                if raw.lstrip()[:1] not in (b"[", b"{"):
-                    title = re.search(rb"<title>(.*?)</title>", raw, re.S)
-                    raise ValueError("HTML statt JSON – vermutlich Bot-Schutz der Seite"
-                                     + (f" ({title.group(1).decode(errors='replace').strip()})" if title else ""))
-            products, shops = json.loads(raw_p), json.loads(raw_s)
+            products = fetch_products()
+            shops = get_json(f"{API}/shops?active=true")
             if not isinstance(products, list) or len(products) < 100:
                 raise ValueError(f"unerwartete Antwort ({type(products).__name__})")
             pf.write_text(json.dumps(products, ensure_ascii=False), encoding="utf-8")

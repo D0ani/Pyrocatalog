@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-10T21:01Z",
+ "updated": "2026-12-15T08:28Z",
  "stores": [
   {
    "key": "lidl",
@@ -47,20 +47,6 @@ window.PYRO_META = {
    "count": 59
   },
   {
-   "key": "kaufland",
-   "name": "Kaufland",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 59
-  },
-  {
-   "key": "penny",
-   "name": "Penny",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 47
-  },
-  {
    "key": "norma",
    "name": "Norma",
    "season": "2026/27",
@@ -68,18 +54,32 @@ window.PYRO_META = {
    "count": 61
   },
   {
+   "key": "penny",
+   "name": "Penny",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 36
+  },
+  {
    "key": "posten-boerse",
    "name": "Posten Börse",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 63
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 76
   },
   {
    "key": "sonder-preis",
    "name": "Sonderpreis Baumarkt",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 26
+   "count": 28
+  },
+  {
+   "key": "kaufland",
+   "name": "Kaufland",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 59
   },
   {
    "key": "wreesmann",
@@ -91,23 +91,30 @@ window.PYRO_META = {
   {
    "key": "jawoll",
    "name": "Jawoll",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 32
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 34
   },
   {
    "key": "zimmermann",
    "name": "Zimmermann",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 89
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 91
   },
   {
    "key": "repo",
    "name": "Repo",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 18
+   "count": 28
+  },
+  {
+   "key": "toom",
+   "name": "Toom",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 27
   },
   {
    "key": "hagebau",
@@ -122,6 +129,13 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 18
+  },
+  {
+   "key": "kruemet",
+   "name": "Kruemet",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 63
   },
   {
    "key": "famila",

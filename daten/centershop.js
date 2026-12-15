@@ -1268,7 +1268,7 @@
   "shots": 144,
   "caliber": "25",
   "duration": "71",
-  "imageVersion": 1,
+  "imageVersion": 1796938924852,
   "image": "bilder/203.webp"
  },
  {
@@ -1473,7 +1473,7 @@
   "price": null,
   "oldPrice": 16.99,
   "currentSeason": false,
-  "imageVersion": 1,
+  "imageVersion": 1796991781434,
   "image": "bilder/837.webp"
  },
  {

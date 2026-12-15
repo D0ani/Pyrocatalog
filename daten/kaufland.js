@@ -70,7 +70,7 @@
   "caliber": "30",
   "duration": "115",
   "isNew": true,
-  "imageVersion": 1796461597051,
+  "imageVersion": 1797061559022,
   "image": "bilder/1400.webp"
  },
  {
@@ -159,7 +159,7 @@
   "shots": 156,
   "caliber": "25",
   "duration": "95",
-  "imageVersion": 1796587807797,
+  "imageVersion": 1797061419877,
   "image": "bilder/716.webp"
  },
  {
@@ -253,7 +253,7 @@
   "shots": 53,
   "caliber": "25",
   "duration": "55",
-  "imageVersion": 1796587862665,
+  "imageVersion": 1797061486067,
   "image": "bilder/713.webp"
  },
  {
@@ -713,7 +713,7 @@
   "shots": 195,
   "caliber": "20",
   "duration": "125",
-  "imageVersion": 1796455428634,
+  "imageVersion": 1797061339512,
   "image": "bilder/806.webp"
  },
  {
