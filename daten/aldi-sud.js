@@ -6,14 +6,14 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": 2.29,
+  "price": 2.99,
   "oldPrice": 3.99,
   "currentSeason": true,
   "shots": 16,
   "caliber": "14",
   "duration": "20",
   "regional": true,
-  "imageVersion": 1797282565188,
+  "imageVersion": 1797406271638,
   "image": "bilder/579.webp"
  },
  {
@@ -40,7 +40,7 @@
   "currentSeason": true,
   "duration": "90",
   "isNew": true,
-  "imageVersion": 1797282600672,
+  "imageVersion": 1797406560070,
   "image": "bilder/1223.webp"
  },
  {
@@ -191,10 +191,10 @@
   "category": "Sonstiges",
   "class": "F1",
   "maker": "Weco",
-  "price": 1.99,
+  "price": 2.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797150719090,
+  "imageVersion": 1797406149822,
   "image": "bilder/1219.webp"
  },
  {
@@ -277,13 +277,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": 24.99,
+  "price": 21.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 80,
   "caliber": "20",
   "isNew": true,
-  "imageVersion": 1797282364067,
+  "imageVersion": 1797406186867,
   "image": "bilder/1218.webp"
  },
  {
@@ -304,13 +304,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": 26.99,
-  "oldPrice": null,
+  "price": 27.99,
+  "oldPrice": 26.99,
   "currentSeason": true,
   "shots": 53,
   "caliber": "25",
   "duration": "50",
-  "imageVersion": 1797282506452,
+  "imageVersion": 1797406221994,
   "image": "bilder/81.webp"
  },
  {
@@ -451,14 +451,14 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": 18.99,
+  "price": 16.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 89,
   "caliber": "20",
   "duration": "40",
   "isNew": true,
-  "imageVersion": 1797282527828,
+  "imageVersion": 1797406255823,
   "image": "bilder/1222.webp"
  }
 ];
