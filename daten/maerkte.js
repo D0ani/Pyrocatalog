@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-15T08:28Z",
+ "updated": "2026-12-16T01:29Z",
  "stores": [
   {
    "key": "lidl",
@@ -28,9 +28,9 @@ window.PYRO_META = {
   {
    "key": "centershop",
    "name": "Centershop",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 154
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 146
   },
   {
    "key": "netto",

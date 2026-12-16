@@ -27,7 +27,8 @@
   "shots": 280,
   "caliber": "19",
   "duration": "80",
-  "imageVersion": 1796991511388
+  "imageVersion": 1796991511388,
+  "image": "bilder/1675.webp"
  },
  {
   "id": 1661,
@@ -40,7 +41,8 @@
   "currentSeason": true,
   "caliber": "17",
   "duration": "70",
-  "imageVersion": 1796990339252
+  "imageVersion": 1796990339252,
+  "image": "bilder/1661.webp"
  },
  {
   "id": 1654,
@@ -51,7 +53,8 @@
   "price": null,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796989197661
+  "imageVersion": 1796989197661,
+  "image": "bilder/1654.webp"
  },
  {
   "id": 1676,
@@ -79,7 +82,8 @@
   "currentSeason": true,
   "shots": 206,
   "duration": "100",
-  "imageVersion": 1796991419560
+  "imageVersion": 1796991419560,
+  "image": "bilder/1672.webp"
  },
  {
   "id": 1656,
@@ -120,7 +124,8 @@
   "price": null,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991673994
+  "imageVersion": 1796991673994,
+  "image": "bilder/1678.webp"
  },
  {
   "id": 1666,
@@ -149,7 +154,8 @@
   "shots": 36,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1796989847436
+  "imageVersion": 1796989847436,
+  "image": "bilder/1657.webp"
  },
  {
   "id": 1665,
@@ -190,7 +196,8 @@
   "shots": 96,
   "caliber": "15",
   "duration": "25",
-  "imageVersion": 1796990758156
+  "imageVersion": 1796990758156,
+  "image": "bilder/1668.webp"
  },
  {
   "id": 1664,
@@ -298,7 +305,8 @@
   "currentSeason": true,
   "caliber": "15",
   "duration": "60",
-  "imageVersion": 1796990282386
+  "imageVersion": 1796990282386,
+  "image": "bilder/1660.webp"
  },
  {
   "id": 1655,
@@ -321,7 +329,8 @@
   "price": null,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991343956
+  "imageVersion": 1796991343956,
+  "image": "bilder/1671.webp"
  },
  {
   "id": 1669,
@@ -335,7 +344,8 @@
   "shots": 86,
   "caliber": "18",
   "duration": "45",
-  "imageVersion": 1796990830365
+  "imageVersion": 1796990830365,
+  "image": "bilder/1669.webp"
  },
  {
   "id": 1658,
@@ -349,7 +359,8 @@
   "shots": 19,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796990032182
+  "imageVersion": 1796990032182,
+  "image": "bilder/1658.webp"
  },
  {
   "id": 1662,
@@ -362,6 +373,7 @@
   "currentSeason": true,
   "caliber": "15",
   "duration": "80",
-  "imageVersion": 1796990488336
+  "imageVersion": 1796990488336,
+  "image": "bilder/1662.webp"
  }
 ];

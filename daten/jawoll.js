@@ -44,7 +44,8 @@
   "caliber": "30",
   "duration": "70",
   "isNew": true,
-  "imageVersion": 1797235719061
+  "imageVersion": 1797235719061,
+  "image": "bilder/2157.webp"
  },
  {
   "id": 889,
@@ -155,7 +156,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797236927549
+  "imageVersion": 1797236927549,
+  "image": "bilder/2167.webp"
  },
  {
   "id": 2153,
@@ -170,7 +172,8 @@
   "caliber": "25",
   "duration": "20",
   "isNew": true,
-  "imageVersion": 1797235280833
+  "imageVersion": 1797235280833,
+  "image": "bilder/2153.webp"
  },
  {
   "id": 2165,
@@ -182,7 +185,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797236346033
+  "imageVersion": 1797236346033,
+  "image": "bilder/2165.webp"
  },
  {
   "id": 906,
@@ -220,7 +224,8 @@
   "caliber": "18",
   "duration": "70",
   "isNew": true,
-  "imageVersion": 1797236191643
+  "imageVersion": 1797236191643,
+  "image": "bilder/2164.webp"
  },
  {
   "id": 909,
@@ -250,7 +255,8 @@
   "caliber": "25",
   "duration": "25",
   "isNew": true,
-  "imageVersion": 1797236049768
+  "imageVersion": 1797236049768,
+  "image": "bilder/2160.webp"
  },
  {
   "id": 2166,
@@ -262,7 +268,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797236342039
+  "imageVersion": 1797236342039,
+  "image": "bilder/2166.webp"
  },
  {
   "id": 897,
@@ -289,7 +296,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797236156104
+  "imageVersion": 1797236156104,
+  "image": "bilder/2163.webp"
  },
  {
   "id": 2159,
@@ -320,7 +328,8 @@
   "caliber": "30",
   "duration": "60",
   "isNew": true,
-  "imageVersion": 1797235589520
+  "imageVersion": 1797235589520,
+  "image": "bilder/2156.webp"
  },
  {
   "id": 888,
@@ -363,7 +372,8 @@
   "caliber": "25",
   "duration": "27",
   "isNew": true,
-  "imageVersion": 1797235410169
+  "imageVersion": 1797235410169,
+  "image": "bilder/2154.webp"
  },
  {
   "id": 898,
@@ -405,7 +415,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797235020803
+  "imageVersion": 1797235020803,
+  "image": "bilder/2152.webp"
  },
  {
   "id": 2161,
@@ -434,7 +445,8 @@
   "caliber": "16",
   "duration": "45",
   "isNew": true,
-  "imageVersion": 1797235851956
+  "imageVersion": 1797235851956,
+  "image": "bilder/2158.webp"
  },
  {
   "id": 905,

@@ -78,7 +78,8 @@
   "shots": 210,
   "caliber": "10",
   "duration": "35",
-  "imageVersion": 1797150454271
+  "imageVersion": 1797150454271,
+  "image": "bilder/1928.webp"
  },
  {
   "id": 1926,
@@ -107,7 +108,8 @@
   "shots": 2,
   "caliber": "20",
   "duration": "3",
-  "imageVersion": 1797160256721
+  "imageVersion": 1797160256721,
+  "image": "bilder/2081.webp"
  },
  {
   "id": 1908,
@@ -118,7 +120,8 @@
   "price": 4.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797149264918
+  "imageVersion": 1797149264918,
+  "image": "bilder/1908.webp"
  },
  {
   "id": 2085,
@@ -145,7 +148,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797163651425
+  "imageVersion": 1797163651425,
+  "image": "bilder/2110.webp"
  },
  {
   "id": 1920,
@@ -171,7 +175,8 @@
   "currentSeason": true,
   "shots": 185,
   "duration": "120",
-  "imageVersion": 1797161986003
+  "imageVersion": 1797161986003,
+  "image": "bilder/2106.webp"
  },
  {
   "id": 2084,
@@ -185,7 +190,8 @@
   "shots": 16,
   "caliber": "25",
   "duration": "25",
-  "imageVersion": 1797160470123
+  "imageVersion": 1797160470123,
+  "image": "bilder/2084.webp"
  },
  {
   "id": 2079,
@@ -197,7 +203,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "40",
-  "imageVersion": 1797160095524
+  "imageVersion": 1797160095524,
+  "image": "bilder/2079.webp"
  },
  {
   "id": 1929,
@@ -223,7 +230,8 @@
   "shots": 156,
   "caliber": "20",
   "duration": "65",
-  "imageVersion": 1797160675820
+  "imageVersion": 1797160675820,
+  "image": "bilder/2089.webp"
  },
  {
   "id": 1914,
@@ -264,7 +272,8 @@
   "shots": 41,
   "caliber": "30",
   "duration": "45",
-  "imageVersion": 1797160828694
+  "imageVersion": 1797160828694,
+  "image": "bilder/2088.webp"
  },
  {
   "id": 2082,
@@ -275,7 +284,8 @@
   "price": 5.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797160323749
+  "imageVersion": 1797160323749,
+  "image": "bilder/2082.webp"
  },
  {
   "id": 2112,
@@ -331,7 +341,8 @@
   "price": 15.0,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797164078990
+  "imageVersion": 1797164078990,
+  "image": "bilder/2115.webp"
  },
  {
   "id": 2092,
@@ -345,7 +356,8 @@
   "shots": 25,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1797181407337
+  "imageVersion": 1797181407337,
+  "image": "bilder/2092.webp"
  },
  {
   "id": 1917,
@@ -372,7 +384,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "shots": 500,
-  "imageVersion": 1797160892123
+  "imageVersion": 1797160892123,
+  "image": "bilder/2095.webp"
  },
  {
   "id": 2083,
@@ -413,7 +426,8 @@
   "currentSeason": true,
   "shots": 4,
   "duration": "60",
-  "imageVersion": 1797161251225
+  "imageVersion": 1797161251225,
+  "image": "bilder/2099.webp"
  },
  {
   "id": 2098,
@@ -424,7 +438,8 @@
   "price": 5.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797161145744
+  "imageVersion": 1797161145744,
+  "image": "bilder/2098.webp"
  },
  {
   "id": 1915,
@@ -438,7 +453,8 @@
   "shots": 152,
   "caliber": "18",
   "duration": "100",
-  "imageVersion": 1797149867606
+  "imageVersion": 1797149867606,
+  "image": "bilder/1915.webp"
  },
  {
   "id": 2094,
@@ -461,7 +477,8 @@
   "price": 12.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797161927840
+  "imageVersion": 1797161927840,
+  "image": "bilder/2105.webp"
  },
  {
   "id": 2093,
@@ -472,7 +489,8 @@
   "price": 4.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797160850624
+  "imageVersion": 1797160850624,
+  "image": "bilder/2093.webp"
  },
  {
   "id": 1924,
@@ -498,7 +516,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "68",
-  "imageVersion": 1797159994062
+  "imageVersion": 1797159994062,
+  "image": "bilder/2077.webp"
  },
  {
   "id": 2101,
@@ -562,7 +581,8 @@
   "price": 2.22,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797160176219
+  "imageVersion": 1797160176219,
+  "image": "bilder/2080.webp"
  },
  {
   "id": 2091,
@@ -613,7 +633,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "50",
-  "imageVersion": 1797150091142
+  "imageVersion": 1797150091142,
+  "image": "bilder/1922.webp"
  },
  {
   "id": 2096,
@@ -624,7 +645,8 @@
   "price": 1.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797160998545
+  "imageVersion": 1797160998545,
+  "image": "bilder/2096.webp"
  },
  {
   "id": 1927,
@@ -635,7 +657,8 @@
   "price": 5.0,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797150349150
+  "imageVersion": 1797150349150,
+  "image": "bilder/1927.webp"
  },
  {
   "id": 2103,
@@ -648,7 +671,8 @@
   "currentSeason": true,
   "shots": 180,
   "duration": "85",
-  "imageVersion": 1797161478086
+  "imageVersion": 1797161478086,
+  "image": "bilder/2103.webp"
  },
  {
   "id": 2113,
@@ -662,7 +686,8 @@
   "shots": 37,
   "caliber": "25",
   "duration": "28",
-  "imageVersion": 1797164036071
+  "imageVersion": 1797164036071,
+  "image": "bilder/2113.webp"
  },
  {
   "id": 2114,
@@ -691,7 +716,8 @@
   "shots": 36,
   "caliber": "25",
   "duration": "35",
-  "imageVersion": 1797150120379
+  "imageVersion": 1797150120379,
+  "image": "bilder/1923.webp"
  },
  {
   "id": 2076,
@@ -715,7 +741,8 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797159863393
+  "imageVersion": 1797159863393,
+  "image": "bilder/2075.webp"
  },
  {
   "id": 1921,
@@ -782,7 +809,8 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797165363613
+  "imageVersion": 1797165363613,
+  "image": "bilder/2119.webp"
  },
  {
   "id": 1912,
@@ -793,7 +821,8 @@
   "price": 6.95,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797149688984
+  "imageVersion": 1797149688984,
+  "image": "bilder/1912.webp"
  },
  {
   "id": 1919,
@@ -804,7 +833,8 @@
   "price": 1.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797150029959
+  "imageVersion": 1797150029959,
+  "image": "bilder/1919.webp"
  },
  {
   "id": 1910,
@@ -818,6 +848,7 @@
   "shots": 48,
   "caliber": "20",
   "duration": "65",
-  "imageVersion": 1797149435382
+  "imageVersion": 1797149435382,
+  "image": "bilder/1910.webp"
  }
 ];

@@ -52,7 +52,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797268216480
+  "imageVersion": 1797268216480,
+  "image": "bilder/2188.webp"
  },
  {
   "id": 1438,
@@ -121,7 +122,8 @@
   "caliber": "30",
   "duration": "30",
   "isNew": true,
-  "imageVersion": 1797269375981
+  "imageVersion": 1797269375981,
+  "image": "bilder/2197.webp"
  },
  {
   "id": 2191,
@@ -134,7 +136,8 @@
   "currentSeason": true,
   "duration": "10",
   "isNew": true,
-  "imageVersion": 1797268633975
+  "imageVersion": 1797268633975,
+  "image": "bilder/2191.webp"
  },
  {
   "id": 1430,
@@ -163,7 +166,8 @@
   "shots": 20,
   "duration": "20",
   "isNew": true,
-  "imageVersion": 1797268221065
+  "imageVersion": 1797268221065,
+  "image": "bilder/2187.webp"
  },
  {
   "id": 1442,
@@ -190,7 +194,8 @@
   "caliber": "20",
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1797268888770
+  "imageVersion": 1797268888770,
+  "image": "bilder/2193.webp"
  },
  {
   "id": 1431,
@@ -233,7 +238,8 @@
   "caliber": "30",
   "duration": "20",
   "isNew": true,
-  "imageVersion": 1797268913468
+  "imageVersion": 1797268913468,
+  "image": "bilder/2194.webp"
  },
  {
   "id": 2196,
@@ -248,7 +254,8 @@
   "caliber": "30",
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1797274057686
+  "imageVersion": 1797274057686,
+  "image": "bilder/2196.webp"
  },
  {
   "id": 1432,
@@ -304,7 +311,8 @@
   "caliber": "25",
   "duration": "5",
   "isNew": true,
-  "imageVersion": 1797268406983
+  "imageVersion": 1797268406983,
+  "image": "bilder/2189.webp"
  },
  {
   "id": 1425,
@@ -331,7 +339,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1797268546815
+  "imageVersion": 1797268546815,
+  "image": "bilder/2190.webp"
  },
  {
   "id": 2195,
@@ -344,7 +353,8 @@
   "currentSeason": true,
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1797269079205
+  "imageVersion": 1797269079205,
+  "image": "bilder/2195.webp"
  },
  {
   "id": 1443,
@@ -380,6 +390,7 @@
   "price": 3.49,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797268782211
+  "imageVersion": 1797268782211,
+  "image": "bilder/2192.webp"
  }
 ];
