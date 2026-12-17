@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-16T16:07Z",
+ "updated": "2026-12-17T11:42Z",
  "stores": [
   {
    "key": "lidl",
@@ -86,7 +86,7 @@ window.PYRO_META = {
    "name": "Wreesmann",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 67
+   "count": 83
   },
   {
    "key": "jawoll",

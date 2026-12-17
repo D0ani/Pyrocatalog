@@ -60,6 +60,18 @@
   "image": "bilder/1488.webp"
  },
  {
+  "id": 2410,
+  "name": "Bang und Scream",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 15.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449628867,
+  "image": "bilder/2410.webp"
+ },
+ {
   "id": 1495,
   "name": "Banzai",
   "category": "Batterie",
@@ -148,6 +160,19 @@
   "duration": "20",
   "imageVersion": 1796720260689,
   "image": "bilder/1499.webp"
+ },
+ {
+  "id": 2402,
+  "name": "Bombenstimmung",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 6.49,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "30",
+  "imageVersion": 1797449337151,
+  "image": "bilder/2402.webp"
  },
  {
   "id": 1452,
@@ -298,6 +323,18 @@
   "image": "bilder/1474.webp"
  },
  {
+  "id": 2405,
+  "name": "Color me Crazy",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 11.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449435210,
+  "image": "bilder/2405.webp"
+ },
+ {
   "id": 1514,
   "name": "Colour Box",
   "category": "Batterie",
@@ -384,6 +421,18 @@
   "duration": "30",
   "imageVersion": 1796716399638,
   "image": "bilder/1459.webp"
+ },
+ {
+  "id": 2401,
+  "name": "Drachenboot Festival",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449308457,
+  "image": "bilder/2401.webp"
  },
  {
   "id": 1492,
@@ -506,6 +555,31 @@
   "image": "bilder/1509.webp"
  },
  {
+  "id": 2403,
+  "name": "Geoshocks",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 11.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "20",
+  "imageVersion": 1797449368893,
+  "image": "bilder/2403.webp"
+ },
+ {
+  "id": 2407,
+  "name": "Glowing Empire",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Pyroland",
+  "price": 29.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449501379,
+  "image": "bilder/2407.webp"
+ },
+ {
   "id": 1478,
   "name": "Gold",
   "category": "Batterie",
@@ -581,6 +655,18 @@
   "image": "bilder/1494.webp"
  },
  {
+  "id": 2406,
+  "name": "Mafioso",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449471792,
+  "image": "bilder/2406.webp"
+ },
+ {
   "id": 1446,
   "name": "Mister X",
   "category": "Batterie",
@@ -648,6 +734,18 @@
   "duration": "46",
   "imageVersion": 1796715472018,
   "image": "bilder/1451.webp"
+ },
+ {
+  "id": 2404,
+  "name": "Petrol Rockets",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449410393,
+  "image": "bilder/2404.webp"
  },
  {
   "id": 1476,
@@ -755,6 +853,33 @@
   "image": "bilder/1506.webp"
  },
  {
+  "id": 2413,
+  "name": "Romisches Licht 20",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 1.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 20,
+  "duration": "12",
+  "imageVersion": 1797450942058,
+  "image": "bilder/2413.webp"
+ },
+ {
+  "id": 2400,
+  "name": "Schnapsdrossel",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "55",
+  "imageVersion": 1797450916919,
+  "image": "bilder/2400.webp"
+ },
+ {
   "id": 1447,
   "name": "Smoke Elephant",
   "category": "Verbund",
@@ -783,6 +908,45 @@
   "duration": "65",
   "imageVersion": 1796719337991,
   "image": "bilder/1490.webp"
+ },
+ {
+  "id": 2399,
+  "name": "Starburst",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Weco",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 54,
+  "caliber": "20",
+  "duration": "30",
+  "imageVersion": 1797449159985,
+  "image": "bilder/2399.webp"
+ },
+ {
+  "id": 2398,
+  "name": "Stardust",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 16.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797450886867,
+  "image": "bilder/2398.webp"
+ },
+ {
+  "id": 2412,
+  "name": "Super Skyhawk",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797451062078,
+  "image": "bilder/2412.webp"
  },
  {
   "id": 1449,
@@ -903,6 +1067,19 @@
   "image": "bilder/1457.webp"
  },
  {
+  "id": 2411,
+  "name": "Turbo Wirbel",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 2.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "5",
+  "imageVersion": 1797449646068,
+  "image": "bilder/2411.webp"
+ },
+ {
   "id": 1496,
   "name": "Unicorn Impressions",
   "category": "Batterie",
@@ -963,6 +1140,18 @@
   "image": "bilder/1479.webp"
  },
  {
+  "id": 2408,
+  "name": "Wishes of Gold",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Weco",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797449520907,
+  "image": "bilder/2408.webp"
+ },
+ {
   "id": 1453,
   "name": "Wolfdog",
   "category": "Verbund",
@@ -991,5 +1180,18 @@
   "duration": "111",
   "imageVersion": 1796720375057,
   "image": "bilder/1502.webp"
+ },
+ {
+  "id": 2409,
+  "name": "XL Drone Spinners",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "10",
+  "imageVersion": 1797449578440,
+  "image": "bilder/2409.webp"
  }
 ];

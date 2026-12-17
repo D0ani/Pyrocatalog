@@ -275,13 +275,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": 24.99,
+  "price": 21.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 80,
   "caliber": "20",
   "isNew": true,
-  "imageVersion": 1797147244801,
+  "imageVersion": 1797507587582,
   "image": "bilder/1547.webp"
  },
  {
