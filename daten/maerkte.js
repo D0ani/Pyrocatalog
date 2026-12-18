@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-17T11:42Z",
+ "updated": "2026-12-18T11:23Z",
  "stores": [
   {
    "key": "lidl",
@@ -40,13 +40,6 @@ window.PYRO_META = {
    "count": 61
   },
   {
-   "key": "thomas-philipps",
-   "name": "Thomas Philipps",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 59
-  },
-  {
    "key": "norma",
    "name": "Norma",
    "season": "2026/27",
@@ -59,6 +52,13 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 36
+  },
+  {
+   "key": "thomas-philipps",
+   "name": "Thomas Philipps",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 59
   },
   {
    "key": "posten-boerse",
@@ -103,6 +103,13 @@ window.PYRO_META = {
    "count": 91
   },
   {
+   "key": "hagebau",
+   "name": "Hagebau",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 24
+  },
+  {
    "key": "repo",
    "name": "Repo",
    "season": "2026/27",
@@ -117,18 +124,18 @@ window.PYRO_META = {
    "count": 27
   },
   {
-   "key": "hagebau",
-   "name": "Hagebau",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 24
-  },
-  {
    "key": "handelshof",
    "name": "Handelshof",
    "season": "2026/27",
    "currentSeason": true,
    "count": 18
+  },
+  {
+   "key": "famila",
+   "name": "Famila",
+   "season": "2025/26",
+   "currentSeason": false,
+   "count": 56
   },
   {
    "key": "kruemet",
@@ -138,11 +145,11 @@ window.PYRO_META = {
    "count": 63
   },
   {
-   "key": "famila",
-   "name": "Famila",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 56
+   "key": "trinkgut",
+   "name": "Trinkgut",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 18
   },
   {
    "key": "mac-geiz",
@@ -171,6 +178,13 @@ window.PYRO_META = {
    "season": "2025/26",
    "currentSeason": false,
    "count": 24
+  },
+  {
+   "key": "v-markt",
+   "name": "V-Markt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 40
   },
   {
    "key": "muller",
