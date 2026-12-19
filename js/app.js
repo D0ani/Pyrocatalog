@@ -65,6 +65,7 @@
     item.store = p.store;
     item.price = p.price ?? null;
     item.oldPrice = p.oldPrice ?? null;
+    item.deals = p.deals ?? null;
     item.title = p.name;
   }
   /* Produkt zu einem Listeneintrag – notfalls aus dem gespeicherten Stand */
@@ -74,7 +75,7 @@
     if (!item.store || !storeByKey[item.store]) return null;
     return {
       id, name: item.title || item.name, store: item.store, price: item.price ?? null,
-      oldPrice: item.oldPrice ?? null, currentSeason: false, delisted: true
+      oldPrice: item.oldPrice ?? null, deals: item.deals ?? null, currentSeason: false, delisted: true
     };
   }
   const cartStoreOf = (id) => cart.get(id)?.store;
@@ -114,7 +115,7 @@
       (!q || p.name.toLowerCase().includes(q) || (p.maker || "").toLowerCase().includes(q) ||
         storeByKey[p.store].name.toLowerCase().includes(q))
     );
-    const pr = (p) => p.price ?? p.oldPrice ?? null;
+    const pr = (p) => listPrice(p)?.value ?? null;
     const sorters = {
       store: (a, b) => order.indexOf(a.store) - order.indexOf(b.store) || a.name.localeCompare(b.name, "de"),
       name: (a, b) => a.name.localeCompare(b.name, "de"),
@@ -164,6 +165,14 @@
     now.className = "price-now" + (p.price == null ? " price-open" : "");
     now.textContent = p.price != null ? fmt(p.price) : "Preis folgt";
     box.appendChild(now);
+    const lp = listPrice(p);
+    if (lp?.label) {
+      const deal = document.createElement("div");
+      deal.className = "price-deal";
+      deal.innerHTML = '<i class="bi bi-tag-fill"></i> ';
+      deal.append(fmt(lp.value) + " " + lp.label);
+      box.appendChild(deal);
+    }
     if (p.oldPrice != null) {
       const old = document.createElement("div");
       old.className = "price-old";
@@ -315,25 +324,45 @@
     return STORES.filter((s) => g.has(s.key)).map((s) => [s, g.get(s.key)]);
   }
 
-  /* Preis für die Einkaufsliste: aktueller Preis, sonst der alte Preis (als „alt“ markiert) */
+  /* Niedrigster möglicher Preis: aktueller Preis oder günstigerer Prospekt-/App-/Kartenpreis
+     (mit Label), sonst der alte Preis (als „alt“ markiert) */
   function listPrice(p) {
-    if (p.price != null) return { value: p.price, old: false };
-    if (p.oldPrice != null) return { value: p.oldPrice, old: true };
-    return null;
+    let lp = p.price != null ? { value: p.price, old: false, label: "" } : null;
+    for (const d of p.deals || []) {
+      if (!lp || d.price < lp.value) lp = { value: d.price, old: false, label: d.label };
+    }
+    if (!lp && p.oldPrice != null) lp = { value: p.oldPrice, old: true, label: "" };
+    return lp;
   }
   const priceText = (lp, factor = 1) => lp ? fmt(lp.value * factor) + (lp.old ? " (alt)" : "") : "Preis folgt";
 
-  function sumOf(entries) {
-    let total = 0, open = 0, oldCount = 0;
+  /* Summe je Markt, abzüglich Rabatt auf den Einkauf (z. B. Lidl Plus: ab 50 € 5 %) */
+  function sumOf(store, entries) {
+    let gross = 0, open = 0, oldCount = 0, dealCount = 0;
     for (const [, it, p] of entries) {
       const lp = listPrice(p);
       if (!lp) { open++; continue; }
-      total += lp.value * it.q;
+      gross += lp.value * it.q;
       if (lp.old) oldCount++;
+      if (lp.label) dealCount++;
     }
-    return { total, open, oldCount };
+    let discount = 0, discountText = "";
+    const step = (store.basket?.steps || []).filter(([min]) => gross >= min).sort((a, b) => b[1] - a[1])[0];
+    if (step) {
+      discount = Math.round(gross * step[1]) / 100;
+      discountText = `abzgl. ${step[1]} % ${store.basket.label} (ab ${fmt(step[0])})`;
+    }
+    return { total: gross - discount, gross, discount, discountText, open, oldCount, dealCount };
   }
   const sumText = (s) => fmt(s.total) + (s.oldCount ? " (inkl. alter Preise)" : "");
+  const addSums = (list) => list.reduce((x, s) => ({
+    total: x.total + s.total, open: x.open + s.open, oldCount: x.oldCount + s.oldCount, dealCount: x.dealCount + s.dealCount
+  }), { total: 0, open: 0, oldCount: 0, dealCount: 0 });
+  /* Hinweis zu einem Basket-Rabatt, der noch nicht erreicht ist */
+  function basketHint(store, s) {
+    const next = (store.basket?.steps || []).filter(([min]) => s.gross < min).sort((a, b) => a[0] - b[0])[0];
+    return next ? `${store.basket.label}: ab ${fmt(next[0])} ${next[1]} % Rabatt` : "";
+  }
 
   function renderCart() {
     const body = $("cartBody");
@@ -360,10 +389,19 @@
         small.className = "small text-body-secondary";
         const lp = listPrice(p);
         small.textContent = lp
-          ? priceText(lp) + " / Stück" + (!lp.old && p.oldPrice != null ? ` · vorher ${fmt(p.oldPrice)}` : "")
+          ? priceText(lp) + " / Stück" +
+            (lp.label && p.price != null ? ` · regulär ${fmt(p.price)}`
+              : !lp.old && p.oldPrice != null ? ` · vorher ${fmt(p.oldPrice)}` : "")
           : "Preis folgt";
         if (lp?.old) small.classList.add("price-old-used");
         info.append(strong, small);
+        if (lp?.label) {
+          const d = document.createElement("div");
+          d.className = "price-deal small";
+          d.innerHTML = '<i class="bi bi-tag-fill"></i> ';
+          d.append(lp.label);
+          info.appendChild(d);
+        }
         if (p.delisted) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-archive"></i> Nicht mehr gelistet', "Der Artikel ist im aktuellen Katalog nicht mehr enthalten – gespeicherter Stand"));
         else if (isUnclear(p)) info.appendChild(badge("b-unclear mt-1", '<i class="bi bi-question-circle"></i> Unklar'));
         if (p.regional) info.appendChild(badge("b-regional mt-1 ms-1", '<i class="bi bi-pin-map"></i> Regional'));
@@ -397,14 +435,21 @@
         li.append(top, edit);
         ul.appendChild(li);
       }
-      const s = sumOf(entries);
+      const s = sumOf(store, entries);
       total += s.total; open += s.open; oldCount += s.oldCount;
-      const sum = document.createElement("div");
-      sum.className = "d-flex justify-content-between fw-semibold small";
-      const l = document.createElement("span"); l.textContent = "Summe " + store.name;
-      const r = document.createElement("span"); r.textContent = sumText(s);
-      sum.append(l, r);
-      body.append(h, ul, sum);
+      const line = (left, right, cls) => {
+        const d = document.createElement("div");
+        d.className = "d-flex justify-content-between small " + (cls || "");
+        const l = document.createElement("span"); l.textContent = left;
+        const r = document.createElement("span"); r.textContent = right;
+        d.append(l, r);
+        return d;
+      };
+      body.append(h, ul);
+      if (s.discount) body.append(line(s.discountText, "−" + fmt(s.discount), "price-deal"));
+      body.append(line("Summe " + store.name, sumText(s), "fw-semibold"));
+      const hint = basketHint(store, s);
+      if (hint) body.append(line(hint, "", "text-body-secondary"));
     }
     $("cartCount").textContent = count;
     $("cartTotal").textContent = fmt(total);
@@ -433,29 +478,42 @@
         const r = tb.insertRow();
         const c1 = r.insertCell();
         c1.textContent = it.name;
-        const flags = [isUnclear(p) && "unklar", p.regional && "nur regional"].filter(Boolean);
-        if (flags.length) { const s = document.createElement("small"); s.textContent = flags.join(", "); c1.appendChild(s); }
-        const c2 = r.insertCell(); c2.className = "r"; c2.textContent = it.q + " ×";
         const lp = listPrice(p);
-        const c3 = r.insertCell(); c3.className = "r"; c3.textContent = priceText(lp);
+        const flags = [lp?.label && "★ " + lp.label + (p.price != null ? ` (regulär ${fmt(p.price)})` : ""),
+          isUnclear(p) && "unklar", p.regional && "nur regional"].filter(Boolean);
+        if (flags.length) { const s = document.createElement("small"); s.textContent = flags.join(" · "); c1.appendChild(s); }
+        const c2 = r.insertCell(); c2.className = "r"; c2.textContent = it.q + " ×";
+        const c3 = r.insertCell(); c3.className = "r"; c3.textContent = priceText(lp) + (lp?.label ? " ★" : "");
         const c4 = r.insertCell(); c4.className = "r"; c4.textContent = lp ? priceText(lp, it.q) : "–";
+      }
+      const s = sumOf(store, entries);
+      a.append(h2, t);
+      if (s.discount) {
+        const dsc = document.createElement("p");
+        dsc.className = "pnote";
+        dsc.textContent = `★ ${s.discountText}: −${fmt(s.discount)}`;
+        a.appendChild(dsc);
       }
       const tot = document.createElement("p");
       tot.className = "ptotal";
-      tot.textContent = `Summe ${store.name}: ${sumText(sumOf(entries))}`;
-      a.append(h2, t, tot);
+      tot.textContent = `Summe ${store.name}: ${sumText(s)}`;
+      a.appendChild(tot);
     }
-    const all = cartGroups().map(([, e]) => sumOf(e))
-      .reduce((x, s) => ({ total: x.total + s.total, open: x.open + s.open, oldCount: x.oldCount + s.oldCount }), { total: 0, open: 0, oldCount: 0 });
+    const all = addSums(cartGroups().map(([store, e]) => sumOf(store, e)));
     const g = document.createElement("p");
     g.className = "ptotal pgrand";
     g.textContent = `Gesamt: ${sumText(all)}`;
     a.appendChild(g);
-    if (all.oldCount || all.open) {
+    const anyDiscount = cartGroups().some(([store, e]) => sumOf(store, e).discount);
+    const notes = [
+      (all.dealCount || anyDiscount) && "★ = niedrigster möglicher Preis: gilt nur mit App/Karte bzw. laut Prospekt (siehe Hinweis am Artikel).",
+      all.oldCount && "(alt) = Preis aus dem Vorjahr, der aktuelle Preis ist noch nicht bekannt.",
+      all.open && "Artikel ganz ohne Preis sind nicht enthalten."
+    ].filter(Boolean);
+    for (const t of notes) {
       const n = document.createElement("p");
       n.className = "pnote";
-      n.textContent = [all.oldCount && "(alt) = Preis aus dem Vorjahr, der aktuelle Preis ist noch nicht bekannt.",
-        all.open && "Artikel ganz ohne Preis sind nicht enthalten."].filter(Boolean).join(" ");
+      n.textContent = t;
       a.appendChild(n);
     }
   }

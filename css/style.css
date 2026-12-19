@@ -78,6 +78,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;op
 .price-now{font-size:1.15rem;font-weight:800;line-height:1.1;color:var(--ink)}
 .price-now.price-open{color:#e9a6c2;font-weight:700;font-size:1rem}
 .price-old{font-size:.8rem;color:var(--muted)}
+.price-deal{font-size:.8rem;font-weight:700;color:#f2c27a;line-height:1.25}
+.price-deal .bi{font-size:.72rem}
 .specs{font-size:.78rem;color:var(--muted)}
 .card-title{font-size:1rem;line-height:1.25}
 .note{background:rgba(31,25,40,.7);border:1px solid var(--line);color:var(--muted)}

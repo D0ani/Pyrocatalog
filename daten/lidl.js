@@ -88,6 +88,12 @@
   "caliber": "20",
   "duration": "40",
   "isNew": true,
+  "deals": [
+   {
+    "price": 9.99,
+    "label": "mit Lidl Plus"
+   }
+  ],
   "imageVersion": 1797518718639,
   "image": "bilder/1326.webp"
  },
@@ -267,6 +273,12 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
+  "deals": [
+   {
+    "price": 2.99,
+    "label": "mit Lidl Plus"
+   }
+  ],
   "imageVersion": 1797519353286,
   "image": "bilder/64.webp"
  },
@@ -566,6 +578,12 @@
   "shots": 82,
   "caliber": "20",
   "duration": "75",
+  "deals": [
+   {
+    "price": 24.99,
+    "label": "mit Lidl Plus"
+   }
+  ],
   "imageVersion": 1797519618164,
   "image": "bilder/32.webp"
  },
@@ -709,6 +727,12 @@
   "currentSeason": true,
   "shots": 93,
   "duration": "110",
+  "deals": [
+   {
+    "price": 49.99,
+    "label": "mit Lidl Plus"
+   }
+  ],
   "imageVersion": 1797519329192,
   "image": "bilder/34.webp"
  },
@@ -826,6 +850,12 @@
   "shots": 18,
   "caliber": "30",
   "duration": "30",
+  "deals": [
+   {
+    "price": 14.99,
+    "label": "mit Lidl Plus"
+   }
+  ],
   "imageVersion": 1797519230477,
   "image": "bilder/16.webp"
  },

@@ -93,6 +93,12 @@
   "price": 22.99,
   "oldPrice": 24.99,
   "currentSeason": true,
+  "deals": [
+   {
+    "price": 19.99,
+    "label": "mit Penny App"
+   }
+  ],
   "imageVersion": 1797267639379,
   "image": "bilder/815.webp"
  },
@@ -133,6 +139,12 @@
   "shots": 48,
   "caliber": "9",
   "duration": "20",
+  "deals": [
+   {
+    "price": 2.99,
+    "label": "mit Penny App"
+   }
+  ],
   "imageVersion": 1797267648987,
   "image": "bilder/466.webp"
  },
@@ -201,6 +213,12 @@
   "price": 11.99,
   "oldPrice": null,
   "currentSeason": true,
+  "deals": [
+   {
+    "price": 9.99,
+    "label": "mit Penny App"
+   }
+  ],
   "imageVersion": 1797267625973,
   "image": "bilder/465.webp"
  },
@@ -370,6 +388,12 @@
   "shots": 78,
   "caliber": "25",
   "duration": "26",
+  "deals": [
+   {
+    "price": 9.99,
+    "label": "mit Penny App"
+   }
+  ],
   "imageVersion": 1797267659101,
   "image": "bilder/467.webp"
  },

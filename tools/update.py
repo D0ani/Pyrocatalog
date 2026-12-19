@@ -31,6 +31,10 @@ DATA_DIR = ROOT / "daten"
 IMG_DIR = ROOT / "bilder"
 MANIFEST = IMG_DIR / "manifest.json"          # id -> Bildversion bzw. Quelle
 EXTRAS = ROOT / "tools" / "extras.json"       # eigene Prospekt-Einträge
+AKTIONEN = ROOT / "tools" / "aktionen.json"   # Prospekt-/App-/Kartenpreise und Einkaufsrabatte
+
+# Bezeichnung für app_price aus der API je Markt
+APP_LABELS = {"lidl": "mit Lidl Plus", "penny": "mit Penny App", "kaufland": "mit Kaufland Card"}
 
 API = "https://discounterfeuerwerk.de/api"
 UA = {"User-Agent": "PyroCatalog-Updater/1.0 (+https://github.com/D0ani/Pyrocatalog)"}
@@ -177,7 +181,10 @@ def download_images(products, max_images: int, delay: float):
 
 
 def norm_name(s: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", s.lower())
+    s = s.lower()
+    for a, b in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ß", "ss"), ("&", "und")):
+        s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9]", "", s)
 
 
 def reuse_images(products):
@@ -267,6 +274,9 @@ def build_record(p, current_season: bool) -> dict:
         r["isNew"] = True
     if p.get("local"):
         r["regional"] = True
+    app = num(p.get("app_price"))
+    if current_season and app is not None and (new_price is None or app < new_price):
+        r["deals"] = [{"price": app, "label": APP_LABELS.get(p.get("shop"), "App-Preis")}]
     if p.get("has_image"):
         r["imageVersion"] = p.get("image_version")
     if (IMG_DIR / f"{p['id']}.webp").exists():
@@ -274,10 +284,23 @@ def build_record(p, current_season: bool) -> dict:
     return r
 
 
+def rule_matches(rule: dict, item: dict) -> bool:
+    """Aktion aus tools/aktionen.json passt auf einen Artikel (Name genau, Kategorie, Namensteil)."""
+    if "name" in rule and norm_name(rule["name"]) != norm_name(item["name"]):
+        return False
+    if "category" in rule and rule["category"] != item["category"]:
+        return False
+    if "nameContains" in rule and norm_name(rule["nameContains"]) not in norm_name(item["name"]):
+        return False
+    return any(k in rule for k in ("name", "category", "nameContains"))
+
+
 def write_data(products, shops):
     season = season_start()
     DATA_DIR.mkdir(exist_ok=True)
     extras = json.loads(EXTRAS.read_text(encoding="utf-8")) if EXTRAS.exists() else []
+    rules = [x for x in json.loads(AKTIONEN.read_text(encoding="utf-8"))
+             if "store" in x] if AKTIONEN.exists() else []
     by_store: dict[str, list] = {}
     meta_stores = []
     for s in shops:
@@ -300,6 +323,12 @@ def write_data(products, shops):
             items.append(rec)
         if not items:
             continue
+        for rule in (x for x in rules if x["store"] == key and "basket" not in x):
+            hits = [i for i in items if rule_matches(rule, i)]
+            if not hits:
+                log(f"  Aktion ohne Treffer: {key} {rule.get('name') or rule.get('category')}")
+            for i in hits:
+                i.setdefault("deals", []).append({"price": rule["price"], "label": rule["label"]})
         items.sort(key=lambda r: r["name"].lower())
         by_store[key] = items
         meta_stores.append({
@@ -309,6 +338,9 @@ def write_data(products, shops):
             "currentSeason": current,
             "count": len(items),
         })
+        basket = next((x for x in rules if x["store"] == key and "basket" in x), None)
+        if basket:
+            meta_stores[-1]["basket"] = {"label": basket["label"], "steps": basket["basket"]}
 
     # alte Marktdateien entfernen, die es nicht mehr gibt
     for f in DATA_DIR.glob("*.js"):

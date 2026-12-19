@@ -12,8 +12,7 @@
   "shots": 16,
   "caliber": "14",
   "duration": "20",
-  "regional": true,
-  "imageVersion": 1797406271638,
+  "imageVersion": 1797603789633,
   "image": "bilder/579.webp"
  },
  {
@@ -40,7 +39,7 @@
   "currentSeason": true,
   "duration": "90",
   "isNew": true,
-  "imageVersion": 1797406560070,
+  "imageVersion": 1797603735866,
   "image": "bilder/1223.webp"
  },
  {
@@ -68,7 +67,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "20",
-  "imageVersion": 1797282253741,
+  "regional": true,
+  "imageVersion": 1797603535845,
   "image": "bilder/95.webp"
  },
  {
@@ -77,13 +77,12 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
-  "oldPrice": 129.0,
+  "price": 129.0,
+  "oldPrice": null,
   "currentSeason": true,
   "shots": 139,
   "duration": "70",
-  "regional": true,
-  "imageVersion": 1,
+  "imageVersion": 1797603302390,
   "image": "bilder/87.webp"
  },
  {
@@ -209,8 +208,7 @@
   "shots": 148,
   "caliber": "25",
   "duration": "60",
-  "regional": true,
-  "imageVersion": 1797282694572,
+  "imageVersion": 1797603833332,
   "image": "bilder/82.webp"
  },
  {
@@ -253,7 +251,7 @@
   "caliber": "15",
   "duration": "80",
   "isNew": true,
-  "imageVersion": 1797282484565,
+  "imageVersion": 1797603644540,
   "image": "bilder/1221.webp"
  },
  {
@@ -314,18 +312,6 @@
   "image": "bilder/81.webp"
  },
  {
-  "id": 587,
-  "name": "Schatzinsel",
-  "category": "Sonstiges",
-  "class": "F2",
-  "maker": "Weco",
-  "price": 4.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "imageVersion": 1797150880115,
-  "image": "bilder/587.webp"
- },
- {
   "id": 86,
   "name": "Sky of Diamonds",
   "category": "Verbund",
@@ -336,7 +322,7 @@
   "currentSeason": true,
   "shots": 152,
   "duration": "130",
-  "imageVersion": 1797282445062,
+  "imageVersion": 1797603409198,
   "image": "bilder/86.webp"
  },
  {
@@ -366,7 +352,7 @@
   "shots": 158,
   "caliber": "20",
   "duration": "80",
-  "imageVersion": 1797282547965,
+  "imageVersion": 1797603444663,
   "image": "bilder/585.webp"
  },
  {
@@ -395,7 +381,7 @@
   "currentSeason": true,
   "shots": 131,
   "duration": "110",
-  "imageVersion": 1797282582313,
+  "imageVersion": 1797603354987,
   "image": "bilder/83.webp"
  },
  {
@@ -458,7 +444,7 @@
   "caliber": "20",
   "duration": "40",
   "isNew": true,
-  "imageVersion": 1797406255823,
+  "imageVersion": 1797603678661,
   "image": "bilder/1222.webp"
  }
 ];

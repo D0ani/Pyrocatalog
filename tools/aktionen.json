@@ -1,0 +1,23 @@
+[
+  {"_hinweis": "Prospekt-, App- und Kartenpreise, von Hand gepflegt. Wird von tools/update.py eingelesen.",
+   "_regeln": {
+     "Einzelartikel": "{\"store\": \"kaufland\", \"name\": \"Diwali\", \"price\": 111.00, \"label\": \"mit Kaufland Card XTRA\"}",
+     "ganze Kategorie": "{\"store\": \"penny\", \"category\": \"Bombenrohr\", \"price\": 2.99, \"label\": \"Prospekt: alle Bombenrohre je 2,99 €\"}",
+     "Kategorie + Name enthält": "{\"store\": \"penny\", \"category\": \"Raketen\", \"nameContains\": \"Rakete\", \"price\": 0.99, \"label\": \"…\"}",
+     "Rabatt auf den Einkauf": "{\"store\": \"lidl\", \"basket\": [[50, 5], [100, 10]], \"label\": \"Lidl Plus\"}  = ab 50 € 5 %, ab 100 € 10 %"
+   },
+   "_kategorien": "Batterie, Verbund, Raketen, Fontäne, Sortiment, Knallkörper, Bombenrohr, Sonstiges",
+   "_appPreise": "App-Preise aus der API (app_price) werden automatisch übernommen."},
+
+  {"store": "kaufland", "name": "Diwali", "price": 111.00, "label": "mit Kaufland Card XTRA",
+   "source": "filiale.kaufland.de/angebote/feuerwerk.html, 29.–31.12.2026"},
+  {"store": "kaufland", "name": "Rocket Super Stars", "price": 29.99, "label": "mit Kaufland Card XTRA",
+   "source": "filiale.kaufland.de/angebote/feuerwerk.html, 29.–31.12.2026"},
+  {"store": "kaufland", "name": "Hyper Biest", "price": 39.99, "label": "mit Kaufland Card XTRA",
+   "source": "filiale.kaufland.de/angebote/feuerwerk.html, 29.–31.12.2026"},
+  {"store": "kaufland", "name": "Schweizer Vulkan", "price": 6.99, "label": "Prospektpreis",
+   "source": "filiale.kaufland.de/angebote/feuerwerk.html, 29.–31.12.2026"},
+
+  {"store": "lidl", "basket": [[50, 5], [100, 10]], "label": "Lidl Plus",
+   "source": "drohnen.de Prospekt-Übersicht 2026/27: 5 % ab 50 €, 10 % ab 100 € Feuerwerkseinkauf"}
+]

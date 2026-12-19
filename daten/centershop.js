@@ -694,7 +694,7 @@
   "caliber": "25",
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1797326646887,
+  "imageVersion": 1797626844579,
   "image": "bilder/2387.webp"
  },
  {
@@ -1413,7 +1413,7 @@
   "duration": "55",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797325917643,
+  "imageVersion": 1797626782795,
   "image": "bilder/2380.webp"
  },
  {

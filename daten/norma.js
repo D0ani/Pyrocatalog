@@ -294,7 +294,7 @@
   "shots": 40,
   "caliber": "30",
   "duration": "60",
-  "imageVersion": 1796930825710,
+  "imageVersion": 1797626830938,
   "image": "bilder/1573.webp"
  },
  {

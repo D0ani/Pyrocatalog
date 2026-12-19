@@ -2,14 +2,27 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-18T11:23Z",
+ "updated": "2026-12-19T06:39Z",
  "stores": [
   {
    "key": "lidl",
    "name": "Lidl",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 67
+   "count": 67,
+   "basket": {
+    "label": "Lidl Plus",
+    "steps": [
+     [
+      50,
+      5
+     ],
+     [
+      100,
+      10
+     ]
+    ]
+   }
   },
   {
    "key": "aldi-nord",
@@ -23,7 +36,7 @@ window.PYRO_META = {
    "name": "Aldi Süd",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 33
+   "count": 32
   },
   {
    "key": "centershop",
@@ -38,6 +51,13 @@ window.PYRO_META = {
    "season": "2025/26",
    "currentSeason": false,
    "count": 61
+  },
+  {
+   "key": "netto-scottie",
+   "name": "Netto Scottie",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 40
   },
   {
    "key": "norma",

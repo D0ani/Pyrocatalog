@@ -145,7 +145,13 @@
   "caliber": "25",
   "duration": "70",
   "imageVersion": 1796455232949,
-  "image": "bilder/717.webp"
+  "image": "bilder/717.webp",
+  "deals": [
+   {
+    "price": 111.0,
+    "label": "mit Kaufland Card XTRA"
+   }
+  ]
  },
  {
   "id": 716,
@@ -311,7 +317,13 @@
   "duration": "40",
   "isNew": true,
   "imageVersion": 1796587565120,
-  "image": "bilder/1397.webp"
+  "image": "bilder/1397.webp",
+  "deals": [
+   {
+    "price": 39.99,
+    "label": "mit Kaufland Card XTRA"
+   }
+  ]
  },
  {
   "id": 723,
@@ -618,7 +630,13 @@
   "oldPrice": null,
   "currentSeason": true,
   "imageVersion": 1796455344868,
-  "image": "bilder/426.webp"
+  "image": "bilder/426.webp",
+  "deals": [
+   {
+    "price": 29.99,
+    "label": "mit Kaufland Card XTRA"
+   }
+  ]
  },
  {
   "id": 715,
@@ -657,7 +675,13 @@
   "currentSeason": true,
   "duration": "50",
   "imageVersion": 1796458868305,
-  "image": "bilder/454.webp"
+  "image": "bilder/454.webp",
+  "deals": [
+   {
+    "price": 6.99,
+    "label": "Prospektpreis"
+   }
+  ]
  },
  {
   "id": 728,

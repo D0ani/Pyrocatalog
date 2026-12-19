@@ -28,7 +28,7 @@
   "caliber": "25",
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1796930788768,
+  "imageVersion": 1797626852777,
   "image": "bilder/1572.webp"
  },
  {
@@ -106,7 +106,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1796930775372,
+  "imageVersion": 1797625517168,
   "image": "bilder/1568.webp"
  },
  {
