@@ -1,6 +1,105 @@
 // Automatisch erzeugt von tools/update.py – nicht von Hand bearbeiten.
 (window.PYRO_DATA = window.PYRO_DATA || {})["norma"] = [
  {
+  "id": 2713,
+  "name": "Amalfi Colors",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 24.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 36,
+  "caliber": "25",
+  "duration": "33",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797676588224,
+  "image": "bilder/2713.webp"
+ },
+ {
+  "id": 2715,
+  "name": "Amsterdam",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 19,
+  "caliber": "30",
+  "duration": "25",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797676971394,
+  "image": "bilder/2715.webp"
+ },
+ {
+  "id": 2710,
+  "name": "Apollos Fackeln",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 5.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "16",
+  "duration": "20",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797676575533,
+  "image": "bilder/2710.webp"
+ },
+ {
+  "id": 2817,
+  "name": "Avalancha",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 200,
+  "caliber": "20",
+  "duration": "95",
+  "regional": true,
+  "imageVersion": 1797685364986,
+  "image": "bilder/2817.webp"
+ },
+ {
+  "id": 379,
+  "name": "Beast of Burden",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 133,
+  "caliber": "20",
+  "duration": "70",
+  "regional": true,
+  "imageVersion": 1797677350169,
+  "image": "bilder/379.webp"
+ },
+ {
+  "id": 2701,
+  "name": "Beyond",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 48,
+  "caliber": "20",
+  "duration": "65",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797674725472,
+  "image": "bilder/2701.webp"
+ },
+ {
   "id": 380,
   "name": "Big Monster",
   "category": "Verbund",
@@ -12,7 +111,7 @@
   "shots": 144,
   "caliber": "25",
   "duration": "84",
-  "imageVersion": 1796931377265,
+  "imageVersion": 1797677202864,
   "image": "bilder/380.webp"
  },
  {
@@ -27,7 +126,8 @@
   "shots": 16,
   "caliber": "15",
   "duration": "30",
-  "imageVersion": 1796934881876,
+  "regional": true,
+  "imageVersion": 1797679000860,
   "image": "bilder/347.webp"
  },
  {
@@ -42,7 +142,7 @@
   "shots": 11,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796930915803,
+  "imageVersion": 1797673249154,
   "image": "bilder/325.webp"
  },
  {
@@ -58,8 +158,55 @@
   "caliber": "25",
   "duration": "56",
   "isNew": true,
-  "imageVersion": 1796932577123,
+  "regional": true,
+  "imageVersion": 1797679069421,
   "image": "bilder/1578.webp"
+ },
+ {
+  "id": 378,
+  "name": "Chainsaw Box",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 79.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 86,
+  "caliber": "25",
+  "duration": "64",
+  "regional": true,
+  "imageVersion": 1797677358598,
+  "image": "bilder/378.webp"
+ },
+ {
+  "id": 2729,
+  "name": "China Boller D",
+  "category": "Knallkörper",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 3.49,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797678815803,
+  "image": "bilder/2729.webp"
+ },
+ {
+  "id": 2716,
+  "name": "Color Thunder Storm",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 16.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 49,
+  "caliber": "20",
+  "duration": "39",
+  "regional": true,
+  "imageVersion": 1797677249551,
+  "image": "bilder/2716.webp"
  },
  {
   "id": 1579,
@@ -74,7 +221,8 @@
   "caliber": "25",
   "duration": "35",
   "isNew": true,
-  "imageVersion": 1796932945529,
+  "regional": true,
+  "imageVersion": 1797679026238,
   "image": "bilder/1579.webp"
  },
  {
@@ -88,7 +236,7 @@
   "currentSeason": true,
   "shots": 100,
   "caliber": "8",
-  "imageVersion": 1796931320555,
+  "imageVersion": 1797677167512,
   "image": "bilder/327.webp"
  },
  {
@@ -102,7 +250,8 @@
   "currentSeason": true,
   "shots": 50,
   "caliber": "8",
-  "imageVersion": 1796934695020,
+  "regional": true,
+  "imageVersion": 1797676238051,
   "image": "bilder/341.webp"
  },
  {
@@ -117,7 +266,7 @@
   "shots": 20,
   "caliber": "30",
   "duration": "55",
-  "imageVersion": 1796933632955,
+  "imageVersion": 1797677759769,
   "image": "bilder/644.webp"
  },
  {
@@ -132,7 +281,7 @@
   "shots": 50,
   "caliber": "20",
   "duration": "50",
-  "imageVersion": 1796930970465,
+  "imageVersion": 1797673276228,
   "image": "bilder/648.webp"
  },
  {
@@ -147,7 +296,8 @@
   "shots": 100,
   "caliber": "25",
   "duration": "80",
-  "imageVersion": 1796931510725,
+  "regional": true,
+  "imageVersion": 1797674257294,
   "image": "bilder/649.webp"
  },
  {
@@ -161,8 +311,24 @@
   "currentSeason": true,
   "shots": 26,
   "duration": "25",
-  "imageVersion": 1796931338969,
+  "imageVersion": 1797677177793,
   "image": "bilder/656.webp"
+ },
+ {
+  "id": 360,
+  "name": "Double Pyro",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 16.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 38,
+  "caliber": "20",
+  "duration": "25",
+  "regional": true,
+  "imageVersion": 1797678022079,
+  "image": "bilder/360.webp"
  },
  {
   "id": 366,
@@ -176,8 +342,42 @@
   "shots": 36,
   "caliber": "15",
   "duration": "20",
-  "imageVersion": 1796933989781,
+  "regional": true,
+  "imageVersion": 1797680332329,
   "image": "bilder/366.webp"
+ },
+ {
+  "id": 2714,
+  "name": "Einstein",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 29.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 58,
+  "caliber": "20",
+  "duration": "45",
+  "regional": true,
+  "imageVersion": 1797676731728,
+  "image": "bilder/2714.webp"
+ },
+ {
+  "id": 2704,
+  "name": "Electric Pulse",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "25",
+  "duration": "28",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797675644306,
+  "image": "bilder/2704.webp"
  },
  {
   "id": 1577,
@@ -191,7 +391,7 @@
   "shots": 120,
   "caliber": "25",
   "duration": "110",
-  "imageVersion": 1796932553933,
+  "imageVersion": 1797677366576,
   "image": "bilder/1577.webp"
  },
  {
@@ -207,8 +407,25 @@
   "caliber": "9",
   "duration": "30",
   "isNew": true,
-  "imageVersion": 1796933564803,
+  "regional": true,
+  "imageVersion": 1797674967867,
   "image": "bilder/1582.webp"
+ },
+ {
+  "id": 374,
+  "name": "Fight of the Titans",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 174,
+  "caliber": "25",
+  "duration": "115",
+  "regional": true,
+  "imageVersion": 1797677211824,
+  "image": "bilder/374.webp"
  },
  {
   "id": 375,
@@ -222,8 +439,24 @@
   "shots": 68,
   "caliber": "20",
   "duration": "70",
-  "imageVersion": 1796931019260,
+  "imageVersion": 1797676778424,
   "image": "bilder/375.webp"
+ },
+ {
+  "id": 2697,
+  "name": "Fireworks Fiesta",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 15.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 67,
+  "caliber": "25",
+  "duration": "35",
+  "isNew": true,
+  "imageVersion": 1797673183093,
+  "image": "bilder/2697.webp"
  },
  {
   "id": 332,
@@ -236,8 +469,24 @@
   "currentSeason": true,
   "shots": 5,
   "duration": "20",
-  "imageVersion": 1796934246794,
+  "imageVersion": 1797678187117,
   "image": "bilder/332.webp"
+ },
+ {
+  "id": 657,
+  "name": "Flex",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 6.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 20,
+  "caliber": "20",
+  "duration": "25",
+  "regional": true,
+  "imageVersion": 1797677677967,
+  "image": "bilder/657.webp"
  },
  {
   "id": 658,
@@ -251,8 +500,55 @@
   "shots": 25,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796934183400,
+  "imageVersion": 1797678051844,
   "image": "bilder/658.webp"
+ },
+ {
+  "id": 2726,
+  "name": "Funkenflug",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 3,
+  "duration": "60",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797679815186,
+  "image": "bilder/2726.webp"
+ },
+ {
+  "id": 2727,
+  "name": "Funky Fountain",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 3,
+  "duration": "60",
+  "regional": true,
+  "imageVersion": 1797679934477,
+  "image": "bilder/2727.webp"
+ },
+ {
+  "id": 358,
+  "name": "Future Cyborg",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 14.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 25,
+  "caliber": "26",
+  "duration": "25",
+  "regional": true,
+  "imageVersion": 1797677593309,
+  "image": "bilder/358.webp"
  },
  {
   "id": 647,
@@ -266,8 +562,24 @@
   "shots": 133,
   "caliber": "30",
   "duration": "69",
-  "imageVersion": 1796931577182,
+  "imageVersion": 1797677219550,
   "image": "bilder/647.webp"
+ },
+ {
+  "id": 2699,
+  "name": "Ghostmaster",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 91,
+  "caliber": "30",
+  "duration": "32",
+  "regional": true,
+  "imageVersion": 1797674009961,
+  "image": "bilder/2699.webp"
  },
  {
   "id": 650,
@@ -279,8 +591,25 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "25",
-  "imageVersion": 1796934709981,
+  "imageVersion": 1797678765934,
   "image": "bilder/650.webp"
+ },
+ {
+  "id": 2724,
+  "name": "Grandezza",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 22.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 54,
+  "caliber": "20",
+  "duration": "50",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797679734540,
+  "image": "bilder/2724.webp"
  },
  {
   "id": 1573,
@@ -294,7 +623,7 @@
   "shots": 40,
   "caliber": "30",
   "duration": "60",
-  "imageVersion": 1797626830938,
+  "imageVersion": 1797673197487,
   "image": "bilder/1573.webp"
  },
  {
@@ -306,7 +635,8 @@
   "price": 9.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796933063496,
+  "regional": true,
+  "imageVersion": 1797674933516,
   "image": "bilder/329.webp"
  },
  {
@@ -319,8 +649,21 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "60",
-  "imageVersion": 1796934575579,
+  "imageVersion": 1797678282402,
   "image": "bilder/651.webp"
+ },
+ {
+  "id": 328,
+  "name": "Hypernova",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 13.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797677744997,
+  "image": "bilder/328.webp"
  },
  {
   "id": 652,
@@ -332,8 +675,54 @@
   "oldPrice": null,
   "currentSeason": true,
   "shots": 180,
-  "imageVersion": 1796934636979,
+  "regional": true,
+  "imageVersion": 1797678912514,
   "image": "bilder/652.webp"
+ },
+ {
+  "id": 2712,
+  "name": "Indian Colors",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 69.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 72,
+  "caliber": "25",
+  "duration": "40",
+  "regional": true,
+  "imageVersion": 1797676553930,
+  "image": "bilder/2712.webp"
+ },
+ {
+  "id": 344,
+  "name": "Keep it real",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 14.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 89,
+  "regional": true,
+  "imageVersion": 1797678746023,
+  "image": "bilder/344.webp"
+ },
+ {
+  "id": 2721,
+  "name": "King Kongs",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 17.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "caliber": "18",
+  "duration": "80",
+  "regional": true,
+  "imageVersion": 1797677628474,
+  "image": "bilder/2721.webp"
  },
  {
   "id": 1584,
@@ -347,8 +736,26 @@
   "shots": 81,
   "caliber": "25",
   "duration": "45",
-  "imageVersion": 1796933974854,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797677377331,
   "image": "bilder/1584.webp"
+ },
+ {
+  "id": 2719,
+  "name": "Light Impulse",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 34.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 48,
+  "caliber": "26",
+  "duration": "46",
+  "regional": true,
+  "imageVersion": 1797679532268,
+  "image": "bilder/2719.webp"
  },
  {
   "id": 1586,
@@ -359,8 +766,57 @@
   "price": 7.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796934581709,
+  "regional": true,
+  "imageVersion": 1797675893146,
   "image": "bilder/1586.webp"
+ },
+ {
+  "id": 350,
+  "name": "Magic",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 9,
+  "caliber": "16",
+  "duration": "15",
+  "regional": true,
+  "imageVersion": 1797677670699,
+  "image": "bilder/350.webp"
+ },
+ {
+  "id": 653,
+  "name": "Majestic",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 39.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 41,
+  "caliber": "30",
+  "duration": "45",
+  "regional": true,
+  "imageVersion": 1797675615154,
+  "image": "bilder/653.webp"
+ },
+ {
+  "id": 345,
+  "name": "Mephistos Fire",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 5.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "19",
+  "duration": "30",
+  "regional": true,
+  "imageVersion": 1797675171889,
+  "image": "bilder/345.webp"
  },
  {
   "id": 323,
@@ -371,8 +827,24 @@
   "price": 14.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796930938745,
+  "imageVersion": 1797673259132,
   "image": "bilder/323.webp"
+ },
+ {
+  "id": 362,
+  "name": "Metalshots",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 150,
+  "caliber": "30",
+  "duration": "80",
+  "regional": true,
+  "imageVersion": 1797677196554,
+  "image": "bilder/362.webp"
  },
  {
   "id": 1580,
@@ -385,7 +857,8 @@
   "currentSeason": true,
   "shots": 220,
   "isNew": true,
-  "imageVersion": 1796933213286,
+  "regional": true,
+  "imageVersion": 1797679008980,
   "image": "bilder/1580.webp"
  },
  {
@@ -400,8 +873,81 @@
   "shots": 36,
   "caliber": "29",
   "duration": "30",
-  "imageVersion": 1796932925381,
+  "regional": true,
+  "imageVersion": 1797679038617,
   "image": "bilder/363.webp"
+ },
+ {
+  "id": 654,
+  "name": "Moonlight Fantasy",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 24.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797678230330,
+  "image": "bilder/654.webp"
+ },
+ {
+  "id": 655,
+  "name": "Mr Detective",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 39.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 40,
+  "caliber": "25",
+  "duration": "35",
+  "regional": true,
+  "imageVersion": 1797677386880,
+  "image": "bilder/655.webp"
+ },
+ {
+  "id": 368,
+  "name": "Mystery Colours",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 19.99,
+  "oldPrice": 21.99,
+  "currentSeason": true,
+  "shots": 381,
+  "caliber": "9",
+  "duration": "80",
+  "regional": true,
+  "imageVersion": 1797677938996,
+  "image": "bilder/368.webp"
+ },
+ {
+  "id": 336,
+  "name": "Mystical Night",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 22.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797684484744,
+  "image": "bilder/336.webp"
+ },
+ {
+  "id": 2709,
+  "name": "Mythos",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 4.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797676448708,
+  "image": "bilder/2709.webp"
  },
  {
   "id": 669,
@@ -412,8 +958,21 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796934680416,
+  "imageVersion": 1797678735635,
   "image": "bilder/669.webp"
+ },
+ {
+  "id": 659,
+  "name": "Night Zone",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 14.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797674725788,
+  "image": "bilder/659.webp"
  },
  {
   "id": 645,
@@ -427,7 +986,7 @@
   "shots": 126,
   "caliber": "19",
   "duration": "100",
-  "imageVersion": 1796930956650,
+  "imageVersion": 1797673269549,
   "image": "bilder/645.webp"
  },
  {
@@ -440,7 +999,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "30",
-  "imageVersion": 1796934265876,
+  "imageVersion": 1797678196428,
   "image": "bilder/660.webp"
  },
  {
@@ -455,8 +1014,25 @@
   "shots": 158,
   "caliber": "20",
   "duration": "150",
-  "imageVersion": 1796931619491,
+  "regional": true,
+  "imageVersion": 1797679178007,
   "image": "bilder/370.webp"
+ },
+ {
+  "id": 661,
+  "name": "Pixy",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 4.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "15",
+  "duration": "30",
+  "regional": true,
+  "imageVersion": 1797678073088,
+  "image": "bilder/661.webp"
  },
  {
   "id": 355,
@@ -470,7 +1046,7 @@
   "shots": 54,
   "caliber": "15",
   "duration": "40",
-  "imageVersion": 1796931005831,
+  "imageVersion": 1797676456408,
   "image": "bilder/355.webp"
  },
  {
@@ -485,7 +1061,8 @@
   "shots": 816,
   "caliber": "16",
   "duration": "100",
-  "imageVersion": 1796931230793,
+  "regional": true,
+  "imageVersion": 1797674119655,
   "image": "bilder/1575.webp"
  },
  {
@@ -498,7 +1075,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "shots": 72,
-  "imageVersion": 1796933651895,
+  "regional": true,
+  "imageVersion": 1797675595808,
   "image": "bilder/662.webp"
  },
  {
@@ -513,8 +1091,42 @@
   "shots": 10,
   "caliber": "18",
   "duration": "12",
-  "imageVersion": 1796931296706,
+  "regional": true,
+  "imageVersion": 1797674168711,
   "image": "bilder/352.webp"
+ },
+ {
+  "id": 2705,
+  "name": "Redline",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 20,
+  "caliber": "20",
+  "duration": "30",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797675702155,
+  "image": "bilder/2705.webp"
+ },
+ {
+  "id": 2720,
+  "name": "Retro Vibe",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 12.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 24,
+  "caliber": "20",
+  "duration": "28",
+  "regional": true,
+  "imageVersion": 1797679571919,
+  "image": "bilder/2720.webp"
  },
  {
   "id": 364,
@@ -528,7 +1140,7 @@
   "shots": 18,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796933947011,
+  "imageVersion": 1797677394049,
   "image": "bilder/364.webp"
  },
  {
@@ -543,7 +1155,8 @@
   "shots": 40,
   "caliber": "30",
   "duration": "80",
-  "imageVersion": 1796931403017,
+  "regional": true,
+  "imageVersion": 1797674182387,
   "image": "bilder/646.webp"
  },
  {
@@ -556,7 +1169,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "isNew": true,
-  "imageVersion": 1796930901478,
+  "imageVersion": 1797673242512,
   "image": "bilder/1574.webp"
  },
  {
@@ -568,8 +1181,42 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796930848825,
+  "regional": true,
+  "imageVersion": 1797673858264,
   "image": "bilder/322.webp"
+ },
+ {
+  "id": 2717,
+  "name": "Rude Awakening",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 25,
+  "caliber": "20",
+  "duration": "19",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797679703599,
+  "image": "bilder/2717.webp"
+ },
+ {
+  "id": 346,
+  "name": "Schwester Pyro",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "20",
+  "duration": "25",
+  "regional": true,
+  "imageVersion": 1797678036761,
+  "image": "bilder/346.webp"
  },
  {
   "id": 1581,
@@ -583,7 +1230,8 @@
   "shots": 25,
   "caliber": "16 / 21",
   "isNew": true,
-  "imageVersion": 1796933719760,
+  "regional": true,
+  "imageVersion": 1797678992429,
   "image": "bilder/1581.webp"
  },
  {
@@ -595,7 +1243,7 @@
   "price": 6.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796934724225,
+  "imageVersion": 1797678773387,
   "image": "bilder/670.webp"
  },
  {
@@ -607,7 +1255,7 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796934558344,
+  "imageVersion": 1797678274508,
   "image": "bilder/335.webp"
  },
  {
@@ -622,7 +1270,8 @@
   "shots": 40,
   "caliber": "25",
   "duration": "35",
-  "imageVersion": 1796932441547,
+  "regional": true,
+  "imageVersion": 1797679019426,
   "image": "bilder/376.webp"
  },
  {
@@ -637,7 +1286,7 @@
   "shots": 25,
   "caliber": "30",
   "duration": "35",
-  "imageVersion": 1796931267338,
+  "imageVersion": 1797676784799,
   "image": "bilder/663.webp"
  },
  {
@@ -652,8 +1301,24 @@
   "shots": 104,
   "caliber": "15",
   "duration": "45",
-  "imageVersion": 1796932337001,
+  "imageVersion": 1797677486268,
   "image": "bilder/367.webp"
+ },
+ {
+  "id": 2722,
+  "name": "Sky Tripper",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 25,
+  "caliber": "20",
+  "duration": "23",
+  "regional": true,
+  "imageVersion": 1797677661282,
+  "image": "bilder/2722.webp"
  },
  {
   "id": 664,
@@ -667,8 +1332,39 @@
   "shots": 36,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796931225791,
+  "regional": true,
+  "imageVersion": 1797674136470,
   "image": "bilder/664.webp"
+ },
+ {
+  "id": 2723,
+  "name": "Solar Flare",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 2.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 16,
+  "caliber": "15",
+  "duration": "30",
+  "regional": true,
+  "imageVersion": 1797677709737,
+  "image": "bilder/2723.webp"
+ },
+ {
+  "id": 2702,
+  "name": "SRS-11",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 16.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797674965401,
+  "image": "bilder/2702.webp"
  },
  {
   "id": 665,
@@ -682,8 +1378,25 @@
   "shots": 60,
   "caliber": "30",
   "duration": "25",
-  "imageVersion": 1796932319641,
+  "regional": true,
+  "imageVersion": 1797674391515,
   "image": "bilder/665.webp"
+ },
+ {
+  "id": 2730,
+  "name": "Stunning Flight",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 89.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 100,
+  "caliber": "25",
+  "duration": "67",
+  "regional": true,
+  "imageVersion": 1797680038167,
+  "image": "bilder/2730.webp"
  },
  {
   "id": 1583,
@@ -697,7 +1410,8 @@
   "shots": 100,
   "caliber": "20",
   "duration": "55",
-  "imageVersion": 1796933918800,
+  "isNew": true,
+  "imageVersion": 1797677915370,
   "image": "bilder/1583.webp"
  },
  {
@@ -710,8 +1424,22 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "20",
-  "imageVersion": 1796934237747,
+  "imageVersion": 1797678176805,
   "image": "bilder/338.webp"
+ },
+ {
+  "id": 334,
+  "name": "Supreme Shots",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 5.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 1,
+  "regional": true,
+  "imageVersion": 1797678265625,
+  "image": "bilder/334.webp"
  },
  {
   "id": 353,
@@ -725,8 +1453,26 @@
   "shots": 16,
   "caliber": "15",
   "duration": "30",
-  "imageVersion": 1796934621613,
+  "regional": true,
+  "imageVersion": 1797678922341,
   "image": "bilder/353.webp"
+ },
+ {
+  "id": 2718,
+  "name": "Tails 2 Burst",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 115.0,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 100,
+  "caliber": "30",
+  "duration": "60",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797679507742,
+  "image": "bilder/2718.webp"
  },
  {
   "id": 1576,
@@ -741,7 +1487,8 @@
   "caliber": "30",
   "duration": "60",
   "isNew": true,
-  "imageVersion": 1796932459969,
+  "regional": true,
+  "imageVersion": 1797674244153,
   "image": "bilder/1576.webp"
  },
  {
@@ -756,8 +1503,41 @@
   "shots": 20,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796934166190,
+  "regional": true,
+  "imageVersion": 1797678952587,
   "image": "bilder/349.webp"
+ },
+ {
+  "id": 361,
+  "name": "The Boss",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 24.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 64,
+  "caliber": "19",
+  "duration": "60",
+  "regional": true,
+  "imageVersion": 1797674104300,
+  "image": "bilder/361.webp"
+ },
+ {
+  "id": 348,
+  "name": "The Force",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 6.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 17,
+  "caliber": "19",
+  "duration": "20",
+  "regional": true,
+  "imageVersion": 1797678062674,
+  "image": "bilder/348.webp"
  },
  {
   "id": 326,
@@ -771,8 +1551,42 @@
   "shots": 16,
   "caliber": "25",
   "duration": "35",
-  "imageVersion": 1796930992870,
+  "regional": true,
+  "imageVersion": 1797679201589,
   "image": "bilder/326.webp"
+ },
+ {
+  "id": 2700,
+  "name": "The Strobe",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 50,
+  "caliber": "30",
+  "duration": "42",
+  "regional": true,
+  "imageVersion": 1797674443386,
+  "image": "bilder/2700.webp"
+ },
+ {
+  "id": 2707,
+  "name": "The Wild Hunt",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 34.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 36,
+  "caliber": "29",
+  "duration": "25",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797675897828,
+  "image": "bilder/2707.webp"
  },
  {
   "id": 666,
@@ -783,8 +1597,25 @@
   "price": 7.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796934649733,
+  "regional": true,
+  "imageVersion": 1797676199543,
   "image": "bilder/666.webp"
+ },
+ {
+  "id": 2725,
+  "name": "Triple Party",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 75,
+  "caliber": "20",
+  "duration": "46",
+  "regional": true,
+  "imageVersion": 1797679768692,
+  "image": "bilder/2725.webp"
  },
  {
   "id": 354,
@@ -798,8 +1629,24 @@
   "shots": 87,
   "caliber": "19",
   "duration": "55",
-  "imageVersion": 1796934199466,
+  "imageVersion": 1797678046289,
   "image": "bilder/354.webp"
+ },
+ {
+  "id": 371,
+  "name": "Turbocharger",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 34.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 126,
+  "caliber": "19",
+  "duration": "100",
+  "regional": true,
+  "imageVersion": 1797674220450,
+  "image": "bilder/371.webp"
  },
  {
   "id": 339,
@@ -813,8 +1660,24 @@
   "shots": 25,
   "caliber": "18",
   "duration": "20",
-  "imageVersion": 1796934603371,
+  "regional": true,
+  "imageVersion": 1797678298609,
   "image": "bilder/339.webp"
+ },
+ {
+  "id": 2728,
+  "name": "Unicorn Fountain",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 3,
+  "duration": "60",
+  "regional": true,
+  "imageVersion": 1797679995037,
+  "image": "bilder/2728.webp"
  },
  {
   "id": 365,
@@ -828,7 +1691,7 @@
   "shots": 36,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796934013104,
+  "imageVersion": 1797677946899,
   "image": "bilder/365.webp"
  },
  {
@@ -842,12 +1705,54 @@
   "currentSeason": true,
   "shots": 90,
   "caliber": "25",
-  "imageVersion": 1796932271873,
+  "regional": true,
+  "imageVersion": 1797674377311,
   "image": "bilder/667.webp"
  },
  {
+  "id": 2698,
+  "name": "Wheels of Fire",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 16.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797673843295,
+  "image": "bilder/2698.webp"
+ },
+ {
+  "id": 2703,
+  "name": "Whistle Bros",
+  "category": "Raketen",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797675257465,
+  "image": "bilder/2703.webp"
+ },
+ {
+  "id": 2708,
+  "name": "Wustenflamme",
+  "category": "Fontäne",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "duration": "60",
+  "regional": true,
+  "imageVersion": 1797675918671,
+  "image": "bilder/2708.webp"
+ },
+ {
   "id": 331,
-  "name": "X Tail Rockets",
+  "name": "X-Tail Rockets",
   "category": "Raketen",
   "class": "F2",
   "maker": "Nico",
@@ -855,8 +1760,21 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "5",
-  "imageVersion": 1796933046849,
+  "imageVersion": 1797677733879,
   "image": "bilder/331.webp"
+ },
+ {
+  "id": 342,
+  "name": "XXL Crackling Balls",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 5.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1797678757162,
+  "image": "bilder/342.webp"
  },
  {
   "id": 1585,
@@ -871,7 +1789,8 @@
   "caliber": "30",
   "duration": "20",
   "isNew": true,
-  "imageVersion": 1796934165941,
+  "regional": true,
+  "imageVersion": 1797678961867,
   "image": "bilder/1585.webp"
  }
 ];

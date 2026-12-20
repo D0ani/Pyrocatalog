@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-19T06:39Z",
+ "updated": "2026-12-20T11:00Z",
  "stores": [
   {
    "key": "lidl",
@@ -64,7 +64,7 @@ window.PYRO_META = {
    "name": "Norma",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 61
+   "count": 118
   },
   {
    "key": "penny",
@@ -81,11 +81,18 @@ window.PYRO_META = {
    "count": 59
   },
   {
+   "key": "kaufland",
+   "name": "Kaufland",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 59
+  },
+  {
    "key": "posten-boerse",
    "name": "Posten Börse",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 76
+   "count": 77
   },
   {
    "key": "sonder-preis",
@@ -93,13 +100,6 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 28
-  },
-  {
-   "key": "kaufland",
-   "name": "Kaufland",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 59
   },
   {
    "key": "wreesmann",
@@ -144,18 +144,18 @@ window.PYRO_META = {
    "count": 27
   },
   {
+   "key": "famila",
+   "name": "Famila",
+   "season": "2025/26",
+   "currentSeason": false,
+   "count": 32
+  },
+  {
    "key": "handelshof",
    "name": "Handelshof",
    "season": "2026/27",
    "currentSeason": true,
    "count": 18
-  },
-  {
-   "key": "famila",
-   "name": "Famila",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 56
   },
   {
    "key": "kruemet",
@@ -170,6 +170,13 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 18
+  },
+  {
+   "key": "sopo-markt",
+   "name": "Sopo Markt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 29
   },
   {
    "key": "mac-geiz",

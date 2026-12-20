@@ -861,6 +861,23 @@
   "image": "bilder/2054.webp"
  },
  {
+  "id": 2706,
+  "name": "Spider Queen",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 5.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 10,
+  "caliber": "20",
+  "duration": "15",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1797675573839,
+  "image": "bilder/2706.webp"
+ },
+ {
   "id": 2061,
   "name": "Spider Queen",
   "category": "Batterie",
