@@ -6,13 +6,13 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 59.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 145,
   "caliber": "20",
   "duration": "75",
-  "imageVersion": 1796991437319,
+  "imageVersion": 1797769347747,
   "image": "bilder/1673.webp"
  },
  {
@@ -21,13 +21,13 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 149.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 280,
   "caliber": "19",
   "duration": "80",
-  "imageVersion": 1796991511388,
+  "imageVersion": 1797769396998,
   "image": "bilder/1675.webp"
  },
  {
@@ -36,13 +36,25 @@
   "category": "Fontäne",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 11.99,
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "17",
   "duration": "70",
-  "imageVersion": 1796990339252,
+  "imageVersion": 1797769217274,
   "image": "bilder/1661.webp"
+ },
+ {
+  "id": 2922,
+  "name": "Crackling Chaos",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Weco",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1797769170450,
+  "image": "bilder/2922.webp"
  },
  {
   "id": 1654,
@@ -50,10 +62,10 @@
   "category": "Raketen",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 12.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796989197661,
+  "imageVersion": 1797769100316,
   "image": "bilder/1654.webp"
  },
  {
@@ -62,13 +74,13 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 34.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 109,
   "caliber": "20",
   "duration": "50",
-  "imageVersion": 1796991534096,
+  "imageVersion": 1797769406304,
   "image": "bilder/1676.webp"
  },
  {
@@ -77,12 +89,12 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 49.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 206,
   "duration": "100",
-  "imageVersion": 1796991419560,
+  "imageVersion": 1797769336160,
   "image": "bilder/1672.webp"
  },
  {
@@ -91,13 +103,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 14.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 83,
   "caliber": "15",
   "duration": "35",
-  "imageVersion": 1796989782395,
+  "imageVersion": 1797769119612,
   "image": "bilder/1656.webp"
  },
  {
@@ -106,13 +118,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 4.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 20,
   "caliber": "16",
   "duration": "25",
-  "imageVersion": 1796990508089,
+  "imageVersion": 1797769238731,
   "image": "bilder/1663.webp"
  },
  {
@@ -121,10 +133,10 @@
   "category": "Raketen",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 16.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991673994,
+  "imageVersion": 1797769428307,
   "image": "bilder/1678.webp"
  },
  {
@@ -133,13 +145,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 24.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 48,
   "caliber": "20",
   "duration": "35",
-  "imageVersion": 1796990563837,
+  "imageVersion": 1797769270748,
   "image": "bilder/1666.webp"
  },
  {
@@ -148,13 +160,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 13.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 36,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1796989847436,
+  "imageVersion": 1797769130081,
   "image": "bilder/1657.webp"
  },
  {
@@ -163,13 +175,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 52,
   "caliber": "22",
   "duration": "45",
-  "imageVersion": 1796990548157,
+  "imageVersion": 1797769260702,
   "image": "bilder/1665.webp"
  },
  {
@@ -178,10 +190,10 @@
   "category": "Raketen",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991558146,
+  "imageVersion": 1797769418484,
   "image": "bilder/1677.webp"
  },
  {
@@ -190,13 +202,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 96,
   "caliber": "15",
   "duration": "25",
-  "imageVersion": 1796990758156,
+  "imageVersion": 1797769290706,
   "image": "bilder/1668.webp"
  },
  {
@@ -205,13 +217,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 8.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 15,
   "caliber": "15",
   "duration": "30",
-  "imageVersion": 1796990527702,
+  "imageVersion": 1797769248222,
   "image": "bilder/1664.webp"
  },
  {
@@ -220,13 +232,27 @@
   "category": "Sortiment",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 24.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 242,
   "duration": "105",
-  "imageVersion": 1796991296462,
+  "imageVersion": 1797769315181,
   "image": "bilder/1670.webp"
+ },
+ {
+  "id": 2923,
+  "name": "Neverdark",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Weco",
+  "price": 39.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 153,
+  "duration": "70",
+  "imageVersion": 1797769387273,
+  "image": "bilder/2923.webp"
  },
  {
   "id": 1659,
@@ -234,10 +260,10 @@
   "category": "Knallkörper",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 5.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796990109029,
+  "imageVersion": 1797769186673,
   "image": "bilder/1659.webp"
  },
  {
@@ -246,13 +272,13 @@
   "category": "Verbund",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 89.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 149,
   "caliber": "25",
   "duration": "115",
-  "imageVersion": 1796991458858,
+  "imageVersion": 1797769358986,
   "image": "bilder/1674.webp"
  },
  {
@@ -261,10 +287,10 @@
   "category": "Sortiment",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991759938,
+  "imageVersion": 1797769437724,
   "image": "bilder/1679.webp"
  },
  {
@@ -273,10 +299,10 @@
   "category": "Knallkörper",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 10.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796989071240,
+  "imageVersion": 1797769088617,
   "image": "bilder/1653.webp"
  },
  {
@@ -285,13 +311,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 56,
   "caliber": "20",
   "duration": "50",
-  "imageVersion": 1796990585715,
+  "imageVersion": 1797769279286,
   "image": "bilder/1667.webp"
  },
  {
@@ -300,12 +326,12 @@
   "category": "Fontäne",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 6.99,
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "15",
   "duration": "60",
-  "imageVersion": 1796990282386,
+  "imageVersion": 1797769205564,
   "image": "bilder/1660.webp"
  },
  {
@@ -314,10 +340,10 @@
   "category": "Raketen",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 7.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796989368257,
+  "imageVersion": 1797769109262,
   "image": "bilder/1655.webp"
  },
  {
@@ -326,10 +352,10 @@
   "category": "Sortiment",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 59.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796991343956,
+  "imageVersion": 1797769324169,
   "image": "bilder/1671.webp"
  },
  {
@@ -338,13 +364,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 86,
   "caliber": "18",
   "duration": "45",
-  "imageVersion": 1796990830365,
+  "imageVersion": 1797769300369,
   "image": "bilder/1669.webp"
  },
  {
@@ -353,13 +379,13 @@
   "category": "Batterie",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
   "shots": 19,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796990032182,
+  "imageVersion": 1797769138484,
   "image": "bilder/1658.webp"
  },
  {
@@ -368,12 +394,12 @@
   "category": "Fontäne",
   "class": "F2",
   "maker": "Weco",
-  "price": null,
+  "price": 14.99,
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "15",
   "duration": "80",
-  "imageVersion": 1796990488336,
+  "imageVersion": 1797769228347,
   "image": "bilder/1662.webp"
  }
 ];

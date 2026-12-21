@@ -63,7 +63,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797147740870,
+  "imageVersion": 1797768331434,
   "image": "bilder/131.webp"
  },
  {
@@ -76,7 +76,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "20",
-  "imageVersion": 1797147267356,
+  "imageVersion": 1797768328874,
   "image": "bilder/132.webp"
  },
  {
@@ -190,7 +190,7 @@
   "shots": 31,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1797148250524,
+  "imageVersion": 1797768324492,
   "image": "bilder/594.webp"
  },
  {

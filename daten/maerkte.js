@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-20T11:00Z",
+ "updated": "2026-12-21T13:07Z",
  "stores": [
   {
    "key": "lidl",
@@ -48,9 +48,9 @@ window.PYRO_META = {
   {
    "key": "netto",
    "name": "Netto",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 61
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 35
   },
   {
    "key": "netto-scottie",
@@ -99,7 +99,7 @@ window.PYRO_META = {
    "name": "Sonderpreis Baumarkt",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 28
+   "count": 25
   },
   {
    "key": "wreesmann",
@@ -123,11 +123,25 @@ window.PYRO_META = {
    "count": 91
   },
   {
+   "key": "hit",
+   "name": "Hit",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 20
+  },
+  {
    "key": "hagebau",
    "name": "Hagebau",
    "season": "2026/27",
    "currentSeason": true,
    "count": 24
+  },
+  {
+   "key": "marktkauf",
+   "name": "Marktkauf",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 41
   },
   {
    "key": "repo",
@@ -141,13 +155,13 @@ window.PYRO_META = {
    "name": "Toom",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 27
+   "count": 29
   },
   {
    "key": "famila",
    "name": "Famila",
-   "season": "2025/26",
-   "currentSeason": false,
+   "season": "2026/27",
+   "currentSeason": true,
    "count": 32
   },
   {
@@ -163,6 +177,13 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 63
+  },
+  {
+   "key": "bbm-baumarkt",
+   "name": "BBM Baumarkt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 8
   },
   {
    "key": "trinkgut",

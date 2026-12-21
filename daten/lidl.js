@@ -12,7 +12,7 @@
   "shots": 24,
   "caliber": "30",
   "duration": "33",
-  "imageVersion": 1797518960533,
+  "imageVersion": 1797781701630,
   "image": "bilder/709.webp"
  },
  {
@@ -28,7 +28,7 @@
   "caliber": "25 / 30",
   "duration": "28",
   "isNew": true,
-  "imageVersion": 1797518822732,
+  "imageVersion": 1797781825031,
   "image": "bilder/1328.webp"
  },
  {
@@ -41,7 +41,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "25",
-  "imageVersion": 1797519667047,
+  "imageVersion": 1797781424500,
   "image": "bilder/708.webp"
  },
  {
@@ -56,7 +56,7 @@
   "shots": 16,
   "caliber": "14",
   "duration": "20",
-  "imageVersion": 1797518981854,
+  "imageVersion": 1797780368737,
   "image": "bilder/684.webp"
  },
  {
@@ -94,7 +94,7 @@
     "label": "mit Lidl Plus"
    }
   ],
-  "imageVersion": 1797518718639,
+  "imageVersion": 1797781584712,
   "image": "bilder/1326.webp"
  },
  {
@@ -126,7 +126,7 @@
   "shots": 31,
   "caliber": "25",
   "duration": "35",
-  "imageVersion": 1797519151433,
+  "imageVersion": 1797781060918,
   "image": "bilder/17.webp"
  },
  {
@@ -157,7 +157,7 @@
   "caliber": "20",
   "duration": "50",
   "isNew": true,
-  "imageVersion": 1797518506346,
+  "imageVersion": 1797781260908,
   "image": "bilder/1324.webp"
  },
  {
@@ -172,7 +172,7 @@
   "shots": 16,
   "caliber": "14",
   "duration": "20",
-  "imageVersion": 1797519007891,
+  "imageVersion": 1797781024656,
   "image": "bilder/4.webp"
  },
  {
@@ -184,7 +184,7 @@
   "price": 3.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797519838784,
+  "imageVersion": 1797781395995,
   "image": "bilder/65.webp"
  },
  {
@@ -199,7 +199,7 @@
   "caliber": "25",
   "duration": "20",
   "isNew": true,
-  "imageVersion": 1797518694709,
+  "imageVersion": 1797780113231,
   "image": "bilder/1325.webp"
  },
  {
@@ -214,7 +214,7 @@
   "shots": 52,
   "caliber": "20",
   "duration": "45",
-  "imageVersion": 1797519091268,
+  "imageVersion": 1797780838074,
   "image": "bilder/27.webp"
  },
  {
@@ -261,7 +261,7 @@
   "shots": 48,
   "caliber": "20",
   "duration": "35",
-  "imageVersion": 1797519128779,
+  "imageVersion": 1797780328939,
   "image": "bilder/686.webp"
  },
  {
@@ -279,7 +279,7 @@
     "label": "mit Lidl Plus"
    }
   ],
-  "imageVersion": 1797519353286,
+  "imageVersion": 1797781158695,
   "image": "bilder/64.webp"
  },
  {
@@ -294,7 +294,7 @@
   "shots": 100,
   "caliber": "8",
   "duration": "38",
-  "imageVersion": 1797519033060,
+  "imageVersion": 1797781209320,
   "image": "bilder/6.webp"
  },
  {
@@ -322,7 +322,7 @@
   "currentSeason": true,
   "shots": 148,
   "duration": "60",
-  "imageVersion": 1797519294238,
+  "imageVersion": 1797780598641,
   "image": "bilder/687.webp"
  },
  {
@@ -385,7 +385,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "55",
-  "imageVersion": 1797519412984,
+  "imageVersion": 1797780476693,
   "image": "bilder/706.webp"
  },
  {
@@ -442,7 +442,7 @@
   "price": 27.99,
   "oldPrice": 26.99,
   "currentSeason": true,
-  "imageVersion": 1797519779621,
+  "imageVersion": 1797781460276,
   "image": "bilder/51.webp"
  },
  {
@@ -458,7 +458,7 @@
   "caliber": "20",
   "duration": "40",
   "isNew": true,
-  "imageVersion": 1797518799111,
+  "imageVersion": 1797781618777,
   "image": "bilder/1327.webp"
  },
  {
@@ -486,7 +486,7 @@
   "shots": 25,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1797519568505,
+  "imageVersion": 1797781499573,
   "image": "bilder/705.webp"
  },
  {
@@ -498,7 +498,7 @@
   "price": 4.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796583581519,
+  "imageVersion": 1797780930834,
   "image": "bilder/52.webp"
  },
  {
@@ -512,7 +512,7 @@
   "currentSeason": true,
   "caliber": "18",
   "duration": "70",
-  "imageVersion": 1797519588557,
+  "imageVersion": 1797780865794,
   "image": "bilder/41.webp"
  },
  {
@@ -524,7 +524,7 @@
   "price": 6.99,
   "oldPrice": 5.99,
   "currentSeason": true,
-  "imageVersion": 1796583663952,
+  "imageVersion": 1797780197972,
   "image": "bilder/59.webp"
  },
  {
@@ -563,7 +563,7 @@
   "price": 9.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796583867855,
+  "imageVersion": 1797780899196,
   "image": "bilder/60.webp"
  },
  {
@@ -584,7 +584,7 @@
     "label": "mit Lidl Plus"
    }
   ],
-  "imageVersion": 1797519618164,
+  "imageVersion": 1797780801837,
   "image": "bilder/32.webp"
  },
  {
@@ -599,7 +599,7 @@
   "shots": 54,
   "caliber": "15",
   "duration": "30",
-  "imageVersion": 1797519057207,
+  "imageVersion": 1797780749832,
   "image": "bilder/9.webp"
  },
  {
@@ -614,7 +614,7 @@
   "shots": 25,
   "caliber": "30",
   "duration": "44",
-  "imageVersion": 1797518935415,
+  "imageVersion": 1797781668032,
   "image": "bilder/704.webp"
  },
  {
@@ -629,7 +629,7 @@
   "shots": 86,
   "caliber": "25 / 30",
   "duration": "83",
-  "imageVersion": 1797518851836,
+  "imageVersion": 1797781793457,
   "image": "bilder/710.webp"
  },
  {
@@ -669,7 +669,7 @@
   "price": 13.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797519760746,
+  "imageVersion": 1797781551357,
   "image": "bilder/48.webp"
  },
  {
@@ -684,7 +684,7 @@
   "shots": 12,
   "caliber": "25",
   "duration": "25",
-  "imageVersion": 1797518907576,
+  "imageVersion": 1797781743851,
   "image": "bilder/703.webp"
  },
  {
@@ -713,7 +713,7 @@
   "shots": 30,
   "caliber": "25",
   "duration": "30",
-  "imageVersion": 1797519204821,
+  "imageVersion": 1797780994280,
   "image": "bilder/20.webp"
  },
  {
@@ -733,7 +733,7 @@
     "label": "mit Lidl Plus"
    }
   ],
-  "imageVersion": 1797519329192,
+  "imageVersion": 1797781102075,
   "image": "bilder/34.webp"
  },
  {
@@ -791,7 +791,7 @@
   "currentSeason": true,
   "shots": 93,
   "isNew": true,
-  "imageVersion": 1797518474036,
+  "imageVersion": 1797781329254,
   "image": "bilder/1323.webp"
  },
  {
@@ -823,7 +823,7 @@
   "shots": 13,
   "caliber": "30",
   "duration": "25",
-  "imageVersion": 1797519252224,
+  "imageVersion": 1797780151468,
   "image": "bilder/13.webp"
  },
  {
@@ -835,7 +835,7 @@
   "price": 8.88,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797519811469,
+  "imageVersion": 1797780712475,
   "image": "bilder/44.webp"
  },
  {
@@ -856,7 +856,7 @@
     "label": "mit Lidl Plus"
    }
   ],
-  "imageVersion": 1797519230477,
+  "imageVersion": 1797780234562,
   "image": "bilder/16.webp"
  },
  {
@@ -915,7 +915,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "50",
-  "imageVersion": 1797519547407,
+  "imageVersion": 1797780963458,
   "image": "bilder/42.webp"
  },
  {
@@ -963,7 +963,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797519643723,
+  "imageVersion": 1797779574592,
   "image": "bilder/50.webp"
  },
  {
@@ -977,7 +977,7 @@
   "currentSeason": true,
   "caliber": "22",
   "duration": "45",
-  "imageVersion": 1797519523961,
+  "imageVersion": 1797780655622,
   "image": "bilder/40.webp"
  },
  {
