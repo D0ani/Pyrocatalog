@@ -146,7 +146,7 @@
   "price": 11.11,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797772389144,
+  "imageVersion": 1797876338689,
   "image": "bilder/3006.webp"
  },
  {

@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-21T13:07Z",
+ "updated": "2026-12-22T12:44Z",
  "stores": [
   {
    "key": "lidl",
@@ -50,7 +50,7 @@ window.PYRO_META = {
    "name": "Netto",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 35
+   "count": 72
   },
   {
    "key": "netto-scottie",
