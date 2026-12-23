@@ -83,7 +83,7 @@
   "caliber": "19",
   "duration": "80",
   "isNew": true,
-  "imageVersion": 1797155090223,
+  "imageVersion": 1798016578655,
   "image": "bilder/2053.webp"
  },
  {

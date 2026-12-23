@@ -2,8 +2,113 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-22T12:44Z",
+ "updated": "2026-12-23T12:21Z",
  "stores": [
+  {
+   "key": "action",
+   "name": "Action",
+   "season": "2025/26",
+   "currentSeason": false,
+   "count": 9
+  },
+  {
+   "key": "aldi-nord",
+   "name": "Aldi Nord",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 30
+  },
+  {
+   "key": "aldi-sud",
+   "name": "Aldi Süd",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 32
+  },
+  {
+   "key": "bbm-baumarkt",
+   "name": "BBM Baumarkt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 8
+  },
+  {
+   "key": "centershop",
+   "name": "Centershop",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 146
+  },
+  {
+   "key": "edeka",
+   "name": "Edeka",
+   "season": "2025/26",
+   "currentSeason": false,
+   "count": 24
+  },
+  {
+   "key": "famila",
+   "name": "Famila",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 32
+  },
+  {
+   "key": "globus-baumarkt",
+   "name": "Globus Baumarkt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 36
+  },
+  {
+   "key": "globus-markthallen",
+   "name": "Globus Markthallen",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 52
+  },
+  {
+   "key": "hagebau",
+   "name": "Hagebau",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 24
+  },
+  {
+   "key": "handelshof",
+   "name": "Handelshof",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 18
+  },
+  {
+   "key": "hit",
+   "name": "Hit",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 20
+  },
+  {
+   "key": "jawoll",
+   "name": "Jawoll",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 34
+  },
+  {
+   "key": "kaufland",
+   "name": "Kaufland",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 59
+  },
+  {
+   "key": "kruemet",
+   "name": "Kruemet",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 63
+  },
   {
    "key": "lidl",
    "name": "Lidl",
@@ -25,25 +130,25 @@ window.PYRO_META = {
    }
   },
   {
-   "key": "aldi-nord",
-   "name": "Aldi Nord",
+   "key": "mac-geiz",
+   "name": "Mac Geiz",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 30
+   "count": 19
   },
   {
-   "key": "aldi-sud",
-   "name": "Aldi Süd",
+   "key": "marktkauf",
+   "name": "Marktkauf",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 32
+   "count": 41
   },
   {
-   "key": "centershop",
-   "name": "Centershop",
+   "key": "muller",
+   "name": "Müller",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 146
+   "count": 12
   },
   {
    "key": "netto",
@@ -74,74 +179,11 @@ window.PYRO_META = {
    "count": 36
   },
   {
-   "key": "thomas-philipps",
-   "name": "Thomas Philipps",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 59
-  },
-  {
-   "key": "kaufland",
-   "name": "Kaufland",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 59
-  },
-  {
    "key": "posten-boerse",
    "name": "Posten Börse",
    "season": "2026/27",
    "currentSeason": true,
    "count": 77
-  },
-  {
-   "key": "sonder-preis",
-   "name": "Sonderpreis Baumarkt",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 25
-  },
-  {
-   "key": "wreesmann",
-   "name": "Wreesmann",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 83
-  },
-  {
-   "key": "jawoll",
-   "name": "Jawoll",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 34
-  },
-  {
-   "key": "zimmermann",
-   "name": "Zimmermann",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 91
-  },
-  {
-   "key": "hit",
-   "name": "Hit",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 20
-  },
-  {
-   "key": "hagebau",
-   "name": "Hagebau",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 24
-  },
-  {
-   "key": "marktkauf",
-   "name": "Marktkauf",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 41
   },
   {
    "key": "repo",
@@ -151,46 +193,18 @@ window.PYRO_META = {
    "count": 28
   },
   {
-   "key": "toom",
-   "name": "Toom",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 29
+   "key": "rewe",
+   "name": "REWE",
+   "season": "2025/26",
+   "currentSeason": false,
+   "count": 24
   },
   {
-   "key": "famila",
-   "name": "Famila",
+   "key": "sonder-preis",
+   "name": "Sonderpreis Baumarkt",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 32
-  },
-  {
-   "key": "handelshof",
-   "name": "Handelshof",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 18
-  },
-  {
-   "key": "kruemet",
-   "name": "Kruemet",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 63
-  },
-  {
-   "key": "bbm-baumarkt",
-   "name": "BBM Baumarkt",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 8
-  },
-  {
-   "key": "trinkgut",
-   "name": "Trinkgut",
-   "season": "2026/27",
-   "currentSeason": true,
-   "count": 18
+   "count": 25
   },
   {
    "key": "sopo-markt",
@@ -200,32 +214,25 @@ window.PYRO_META = {
    "count": 29
   },
   {
-   "key": "mac-geiz",
-   "name": "Mac Geiz",
+   "key": "thomas-philipps",
+   "name": "Thomas Philipps",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 19
+   "count": 59
   },
   {
-   "key": "globus-baumarkt",
-   "name": "Globus Baumarkt",
+   "key": "toom",
+   "name": "Toom",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 36
+   "count": 29
   },
   {
-   "key": "edeka",
-   "name": "Edeka",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 24
-  },
-  {
-   "key": "rewe",
-   "name": "REWE",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 24
+   "key": "trinkgut",
+   "name": "Trinkgut",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 18
   },
   {
    "key": "v-markt",
@@ -235,18 +242,18 @@ window.PYRO_META = {
    "count": 40
   },
   {
-   "key": "muller",
-   "name": "Müller",
+   "key": "wreesmann",
+   "name": "Wreesmann",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 12
+   "count": 83
   },
   {
-   "key": "action",
-   "name": "Action",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 9
+   "key": "zimmermann",
+   "name": "Zimmermann",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 91
   }
  ]
 };

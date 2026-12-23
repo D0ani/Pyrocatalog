@@ -240,7 +240,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "regional": true,
-  "imageVersion": 1797798375741,
+  "imageVersion": 1798013035569,
   "image": "bilder/859.webp"
  },
  {
@@ -424,7 +424,7 @@
   "currentSeason": true,
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797875743513,
+  "imageVersion": 1798013973102,
   "image": "bilder/3337.webp"
  },
  {
