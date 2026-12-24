@@ -1,21 +1,6 @@
 // Automatisch erzeugt von tools/update.py – nicht von Hand bearbeiten.
 (window.PYRO_DATA = window.PYRO_DATA || {})["wreesmann"] = [
  {
-  "id": 1483,
-  "name": "Alien Hunter",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Weco",
-  "price": 55.55,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 145,
-  "caliber": "20",
-  "duration": "75",
-  "imageVersion": 1796718929720,
-  "image": "bilder/1483.webp"
- },
- {
   "id": 1454,
   "name": "All Inclusive 120",
   "category": "Batterie",
@@ -27,7 +12,7 @@
   "shots": 48,
   "caliber": "25",
   "duration": "120",
-  "imageVersion": 1796715626755,
+  "imageVersion": 1798046378195,
   "image": "bilder/1454.webp"
  },
  {
@@ -41,7 +26,7 @@
   "currentSeason": true,
   "shots": 56,
   "caliber": "20",
-  "imageVersion": 1796718965602,
+  "imageVersion": 1798046394372,
   "image": "bilder/1482.webp"
  },
  {
@@ -56,7 +41,7 @@
   "shots": 25,
   "caliber": "30",
   "duration": "30",
-  "imageVersion": 1796719181522,
+  "imageVersion": 1798045263350,
   "image": "bilder/1488.webp"
  },
  {
@@ -68,7 +53,7 @@
   "price": 15.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449628867,
+  "imageVersion": 1798045468337,
   "image": "bilder/2410.webp"
  },
  {
@@ -83,23 +68,8 @@
   "shots": 25,
   "caliber": "20",
   "duration": "15",
-  "imageVersion": 1796720081220,
+  "imageVersion": 1798046144761,
   "image": "bilder/1495.webp"
- },
- {
-  "id": 1484,
-  "name": "Big Rhino",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 84.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 144,
-  "caliber": "25",
-  "duration": "90",
-  "imageVersion": 1796718985107,
-  "image": "bilder/1484.webp"
  },
  {
   "id": 1489,
@@ -113,7 +83,7 @@
   "shots": 88,
   "caliber": "11",
   "duration": "35",
-  "imageVersion": 1796719245329,
+  "imageVersion": 1798045714030,
   "image": "bilder/1489.webp"
  },
  {
@@ -128,7 +98,7 @@
   "shots": 36,
   "caliber": "14",
   "duration": "17",
-  "imageVersion": 1796815128111,
+  "imageVersion": 1798046462049,
   "image": "bilder/1493.webp"
  },
  {
@@ -143,7 +113,7 @@
   "shots": 252,
   "caliber": "14",
   "duration": "115",
-  "imageVersion": 1796720346471,
+  "imageVersion": 1798044852962,
   "image": "bilder/1501.webp"
  },
  {
@@ -158,7 +128,7 @@
   "shots": 5,
   "caliber": "25",
   "duration": "20",
-  "imageVersion": 1796720260689,
+  "imageVersion": 1798045357563,
   "image": "bilder/1499.webp"
  },
  {
@@ -171,7 +141,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "30",
-  "imageVersion": 1797449337151,
+  "imageVersion": 1798046224412,
   "image": "bilder/2402.webp"
  },
  {
@@ -186,7 +156,7 @@
   "shots": 16,
   "caliber": "20",
   "duration": "22",
-  "imageVersion": 1796715502179,
+  "imageVersion": 1798044839620,
   "image": "bilder/1452.webp"
  },
  {
@@ -201,7 +171,7 @@
   "shots": 50,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1796720178407,
+  "imageVersion": 1798045253782,
   "image": "bilder/1498.webp"
  },
  {
@@ -216,7 +186,7 @@
   "shots": 38,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1796721051245,
+  "imageVersion": 1798045535566,
   "image": "bilder/1510.webp"
  },
  {
@@ -231,7 +201,7 @@
   "shots": 19,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796716300389,
+  "imageVersion": 1798046386428,
   "image": "bilder/1456.webp"
  },
  {
@@ -246,12 +216,12 @@
   "shots": 100,
   "caliber": "8",
   "duration": "22",
-  "imageVersion": 1796718256090,
+  "imageVersion": 1798046451096,
   "image": "bilder/1475.webp"
  },
  {
   "id": 1463,
-  "name": "Boser Lehrer",
+  "name": "Boser Lehrera",
   "category": "Fontäne",
   "class": "F2",
   "maker": "Lesli",
@@ -259,7 +229,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "22",
-  "imageVersion": 1796716906827,
+  "imageVersion": 1798045838291,
   "image": "bilder/1463.webp"
  },
  {
@@ -274,7 +244,7 @@
   "shots": 25,
   "caliber": "25",
   "duration": "30",
-  "imageVersion": 1796716828313,
+  "imageVersion": 1798045702238,
   "image": "bilder/1461.webp"
  },
  {
@@ -289,7 +259,7 @@
   "shots": 100,
   "caliber": "25",
   "duration": "80",
-  "imageVersion": 1796720632291,
+  "imageVersion": 1798045930971,
   "image": "bilder/1505.webp"
  },
  {
@@ -304,7 +274,7 @@
   "shots": 100,
   "caliber": "11",
   "duration": "35",
-  "imageVersion": 1796718086624,
+  "imageVersion": 1798046198955,
   "image": "bilder/1473.webp"
  },
  {
@@ -319,7 +289,7 @@
   "shots": 86,
   "caliber": "25",
   "duration": "64",
-  "imageVersion": 1796718161885,
+  "imageVersion": 1798046436058,
   "image": "bilder/1474.webp"
  },
  {
@@ -331,7 +301,7 @@
   "price": 11.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449435210,
+  "imageVersion": 1798046182171,
   "image": "bilder/2405.webp"
  },
  {
@@ -346,7 +316,7 @@
   "shots": 100,
   "caliber": "8",
   "duration": "20",
-  "imageVersion": 1796721264810,
+  "imageVersion": 1798045375513,
   "image": "bilder/1514.webp"
  },
  {
@@ -361,7 +331,7 @@
   "shots": 183,
   "caliber": "30",
   "duration": "85",
-  "imageVersion": 1796720626012,
+  "imageVersion": 1798046262634,
   "image": "bilder/1503.webp"
  },
  {
@@ -374,7 +344,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "56",
-  "imageVersion": 1796720606617,
+  "imageVersion": 1798045870147,
   "image": "bilder/1504.webp"
  },
  {
@@ -389,7 +359,7 @@
   "shots": 25,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796715432196,
+  "imageVersion": 1798046304086,
   "image": "bilder/1450.webp"
  },
  {
@@ -404,23 +374,8 @@
   "shots": 50,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1796721206034,
+  "imageVersion": 1798045807195,
   "image": "bilder/1512.webp"
- },
- {
-  "id": 1459,
-  "name": "Disco Tails",
-  "category": "Batterie",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 6.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 100,
-  "caliber": "11",
-  "duration": "30",
-  "imageVersion": 1796716399638,
-  "image": "bilder/1459.webp"
  },
  {
   "id": 2401,
@@ -431,7 +386,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449308457,
+  "imageVersion": 1798046251527,
   "image": "bilder/2401.webp"
  },
  {
@@ -446,7 +401,7 @@
   "shots": 36,
   "caliber": "16",
   "duration": "25",
-  "imageVersion": 1796719589056,
+  "imageVersion": 1798045628390,
   "image": "bilder/1492.webp"
  },
  {
@@ -461,7 +416,7 @@
   "shots": 24,
   "caliber": "20",
   "duration": "20",
-  "imageVersion": 1796718781922,
+  "imageVersion": 1798045476332,
   "image": "bilder/1481.webp"
  },
  {
@@ -476,23 +431,8 @@
   "shots": 381,
   "caliber": "15",
   "duration": "80",
-  "imageVersion": 1796719117176,
+  "imageVersion": 1798046113756,
   "image": "bilder/1486.webp"
- },
- {
-  "id": 1511,
-  "name": "Fancyland",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Weco",
-  "price": 34.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 109,
-  "caliber": "20",
-  "duration": "50",
-  "imageVersion": 1796721082159,
-  "image": "bilder/1511.webp"
  },
  {
   "id": 1497,
@@ -506,23 +446,8 @@
   "shots": 3,
   "caliber": "16",
   "duration": "60",
-  "imageVersion": 1796720144392,
+  "imageVersion": 1798046053789,
   "image": "bilder/1497.webp"
- },
- {
-  "id": 1477,
-  "name": "Feuerzauber 2",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Startrade",
-  "price": 129.0,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 201,
-  "caliber": "20",
-  "duration": "115",
-  "imageVersion": 1796718726317,
-  "image": "bilder/1477.webp"
  },
  {
   "id": 1458,
@@ -536,7 +461,7 @@
   "shots": 50,
   "caliber": "9",
   "duration": "22",
-  "imageVersion": 1796716272575,
+  "imageVersion": 1798045232353,
   "image": "bilder/1458.webp"
  },
  {
@@ -551,7 +476,7 @@
   "shots": 66,
   "caliber": "16",
   "duration": "40",
-  "imageVersion": 1796721078441,
+  "imageVersion": 1798046311503,
   "image": "bilder/1509.webp"
  },
  {
@@ -564,7 +489,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "caliber": "20",
-  "imageVersion": 1797449368893,
+  "imageVersion": 1798046191119,
   "image": "bilder/2403.webp"
  },
  {
@@ -576,7 +501,7 @@
   "price": 29.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449501379,
+  "imageVersion": 1798046022202,
   "image": "bilder/2407.webp"
  },
  {
@@ -591,7 +516,7 @@
   "shots": 10,
   "caliber": "19",
   "duration": "20",
-  "imageVersion": 1796718476483,
+  "imageVersion": 1798045343918,
   "image": "bilder/1478.webp"
  },
  {
@@ -606,7 +531,7 @@
   "shots": 337,
   "caliber": "15",
   "duration": "55",
-  "imageVersion": 1796717922385,
+  "imageVersion": 1798046104263,
   "image": "bilder/1470.webp"
  },
  {
@@ -621,23 +546,8 @@
   "shots": 25,
   "caliber": "30",
   "duration": "35",
-  "imageVersion": 1796715237357,
+  "imageVersion": 1798045996598,
   "image": "bilder/1448.webp"
- },
- {
-  "id": 1462,
-  "name": "Invincible",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Weco",
-  "price": 89.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 180,
-  "caliber": "20",
-  "duration": "70",
-  "imageVersion": 1796716540939,
-  "image": "bilder/1462.webp"
  },
  {
   "id": 1494,
@@ -651,7 +561,7 @@
   "shots": 13,
   "caliber": "19",
   "duration": "33",
-  "imageVersion": 1796719757692,
+  "imageVersion": 1798046207835,
   "image": "bilder/1494.webp"
  },
  {
@@ -663,50 +573,8 @@
   "price": 7.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449471792,
+  "imageVersion": 1798046061799,
   "image": "bilder/2406.webp"
- },
- {
-  "id": 1446,
-  "name": "Mister X",
-  "category": "Batterie",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 8.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 14,
-  "caliber": "20",
-  "duration": "19",
-  "imageVersion": 1796938645174,
-  "image": "bilder/1446.webp"
- },
- {
-  "id": 1487,
-  "name": "Mosaik",
-  "category": "Batterie",
-  "class": "F2",
-  "maker": "Weco",
-  "price": 2.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 16,
-  "caliber": "14",
-  "duration": "20",
-  "imageVersion": 1796719137706,
-  "image": "bilder/1487.webp"
- },
- {
-  "id": 1500,
-  "name": "Night Crawlers",
-  "category": "Sonstiges",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 6.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "imageVersion": 1796720285125,
-  "image": "bilder/1500.webp"
  },
  {
   "id": 1472,
@@ -717,23 +585,8 @@
   "price": 2.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1796718005379,
+  "imageVersion": 1798045315268,
   "image": "bilder/1472.webp"
- },
- {
-  "id": 1451,
-  "name": "Paradise City",
-  "category": "Batterie",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 27.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 82,
-  "caliber": "20",
-  "duration": "46",
-  "imageVersion": 1796715472018,
-  "image": "bilder/1451.webp"
  },
  {
   "id": 2404,
@@ -744,7 +597,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449410393,
+  "imageVersion": 1798046134890,
   "image": "bilder/2404.webp"
  },
  {
@@ -759,23 +612,8 @@
   "shots": 192,
   "caliber": "10",
   "duration": "40",
-  "imageVersion": 1796718499266,
+  "imageVersion": 1798046412159,
   "image": "bilder/1476.webp"
- },
- {
-  "id": 1491,
-  "name": "Prezident Piro",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 89.99,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 144,
-  "caliber": "25",
-  "duration": "105",
-  "imageVersion": 1796719453122,
-  "image": "bilder/1491.webp"
  },
  {
   "id": 1464,
@@ -789,23 +627,20 @@
   "shots": 87,
   "caliber": "19",
   "duration": "55",
-  "imageVersion": 1796716901055,
+  "imageVersion": 1798046122617,
   "image": "bilder/1464.webp"
  },
  {
-  "id": 1460,
-  "name": "Pyro Meister",
-  "category": "Verbund",
+  "id": 3515,
+  "name": "Pyro Party",
+  "category": "Sortiment",
   "class": "F2",
   "maker": "Lesli",
-  "price": 24.99,
+  "price": 6.99,
   "oldPrice": null,
   "currentSeason": true,
-  "shots": 40,
-  "caliber": "20",
-  "duration": "65",
-  "imageVersion": 1796716451670,
-  "image": "bilder/1460.webp"
+  "imageVersion": 1798045196775,
+  "image": "bilder/3515.webp"
  },
  {
   "id": 1468,
@@ -819,7 +654,7 @@
   "shots": 26,
   "caliber": "20",
   "duration": "25",
-  "imageVersion": 1796717607219,
+  "imageVersion": 1798045941256,
   "image": "bilder/1468.webp"
  },
  {
@@ -834,7 +669,7 @@
   "shots": 16,
   "caliber": "18",
   "duration": "25",
-  "imageVersion": 1796717508167,
+  "imageVersion": 1798046214690,
   "image": "bilder/1465.webp"
  },
  {
@@ -849,7 +684,7 @@
   "shots": 144,
   "caliber": "25",
   "duration": "55",
-  "imageVersion": 1796720809238,
+  "imageVersion": 1798045565481,
   "image": "bilder/1506.webp"
  },
  {
@@ -863,7 +698,7 @@
   "currentSeason": true,
   "shots": 20,
   "duration": "12",
-  "imageVersion": 1797450942058,
+  "imageVersion": 1798044846506,
   "image": "bilder/2413.webp"
  },
  {
@@ -876,23 +711,8 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "55",
-  "imageVersion": 1797450916919,
+  "imageVersion": 1798046237486,
   "image": "bilder/2400.webp"
- },
- {
-  "id": 1447,
-  "name": "Smoke Elephant",
-  "category": "Verbund",
-  "class": "F2",
-  "maker": "Lesli",
-  "price": 109.0,
-  "oldPrice": null,
-  "currentSeason": true,
-  "shots": 133,
-  "caliber": "30",
-  "duration": "69",
-  "imageVersion": 1796715118607,
-  "image": "bilder/1447.webp"
  },
  {
   "id": 1490,
@@ -906,7 +726,7 @@
   "shots": 152,
   "caliber": "20",
   "duration": "65",
-  "imageVersion": 1796719337991,
+  "imageVersion": 1798045952410,
   "image": "bilder/1490.webp"
  },
  {
@@ -921,7 +741,7 @@
   "shots": 54,
   "caliber": "20",
   "duration": "30",
-  "imageVersion": 1797449159985,
+  "imageVersion": 1798046318854,
   "image": "bilder/2399.webp"
  },
  {
@@ -933,7 +753,7 @@
   "price": 16.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797450886867,
+  "imageVersion": 1798046368081,
   "image": "bilder/2398.webp"
  },
  {
@@ -945,7 +765,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797451062078,
+  "imageVersion": 1798044830092,
   "image": "bilder/2412.webp"
  },
  {
@@ -960,7 +780,7 @@
   "shots": 10,
   "caliber": "18",
   "duration": "12",
-  "imageVersion": 1796715318690,
+  "imageVersion": 1798045827625,
   "image": "bilder/1449.webp"
  },
  {
@@ -975,7 +795,7 @@
   "shots": 160,
   "caliber": "20",
   "duration": "80",
-  "imageVersion": 1796717359084,
+  "imageVersion": 1798045305144,
   "image": "bilder/1467.webp"
  },
  {
@@ -990,7 +810,7 @@
   "shots": 24,
   "caliber": "30",
   "duration": "100",
-  "imageVersion": 1796721218315,
+  "imageVersion": 1798046086937,
   "image": "bilder/1513.webp"
  },
  {
@@ -1005,7 +825,7 @@
   "shots": 25,
   "caliber": "20",
   "duration": "23",
-  "imageVersion": 1796715652631,
+  "imageVersion": 1798046427004,
   "image": "bilder/1455.webp"
  },
  {
@@ -1020,7 +840,7 @@
   "shots": 88,
   "caliber": "20",
   "duration": "62",
-  "imageVersion": 1796717885454,
+  "imageVersion": 1798046269068,
   "image": "bilder/1471.webp"
  },
  {
@@ -1035,7 +855,7 @@
   "shots": 25,
   "caliber": "30",
   "duration": "32",
-  "imageVersion": 1796719151360,
+  "imageVersion": 1798046243449,
   "image": "bilder/1485.webp"
  },
  {
@@ -1050,7 +870,7 @@
   "shots": 180,
   "caliber": "8",
   "duration": "25",
-  "imageVersion": 1796717650955,
+  "imageVersion": 1798045818027,
   "image": "bilder/1469.webp"
  },
  {
@@ -1063,7 +883,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "90",
-  "imageVersion": 1796716239663,
+  "imageVersion": 1798046070066,
   "image": "bilder/1457.webp"
  },
  {
@@ -1076,7 +896,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "5",
-  "imageVersion": 1797449646068,
+  "imageVersion": 1798045440898,
   "image": "bilder/2411.webp"
  },
  {
@@ -1091,7 +911,7 @@
   "shots": 25,
   "caliber": "18",
   "duration": "20",
-  "imageVersion": 1796720114071,
+  "imageVersion": 1798045459396,
   "image": "bilder/1496.webp"
  },
  {
@@ -1106,7 +926,7 @@
   "shots": 200,
   "caliber": "20",
   "duration": "102",
-  "imageVersion": 1796720952377,
+  "imageVersion": 1798045575893,
   "image": "bilder/1507.webp"
  },
  {
@@ -1121,7 +941,7 @@
   "shots": 64,
   "caliber": "11",
   "duration": "25",
-  "imageVersion": 1796718770821,
+  "imageVersion": 1798045853373,
   "image": "bilder/1480.webp"
  },
  {
@@ -1136,8 +956,23 @@
   "shots": 36,
   "caliber": "25",
   "duration": "20",
-  "imageVersion": 1796718637828,
+  "imageVersion": 1798046325869,
   "image": "bilder/1479.webp"
+ },
+ {
+  "id": 3516,
+  "name": "Watt The Fck",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 24.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 36,
+  "caliber": "20",
+  "duration": "23",
+  "imageVersion": 1798045726049,
+  "image": "bilder/3516.webp"
  },
  {
   "id": 2408,
@@ -1148,7 +983,7 @@
   "price": 19.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797449520907,
+  "imageVersion": 1798046005661,
   "image": "bilder/2408.webp"
  },
  {
@@ -1163,7 +998,7 @@
   "shots": 130,
   "caliber": "25",
   "duration": "120",
-  "imageVersion": 1796715529108,
+  "imageVersion": 1798045448493,
   "image": "bilder/1453.webp"
  },
  {
@@ -1178,7 +1013,7 @@
   "shots": 100,
   "caliber": "20",
   "duration": "111",
-  "imageVersion": 1796720375057,
+  "imageVersion": 1798046443822,
   "image": "bilder/1502.webp"
  },
  {
@@ -1191,7 +1026,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "10",
-  "imageVersion": 1797449578440,
+  "imageVersion": 1798045860615,
   "image": "bilder/2409.webp"
  }
 ];

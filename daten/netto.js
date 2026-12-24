@@ -48,6 +48,23 @@
   "image": "bilder/3201.webp"
  },
  {
+  "id": 3536,
+  "name": "Attraction",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Riakeo",
+  "price": 119.0,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 66,
+  "caliber": "30",
+  "duration": "70",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798101436305,
+  "image": "bilder/3536.webp"
+ },
+ {
   "id": 864,
   "name": "Bangkok Special",
   "category": "Sortiment",
@@ -102,7 +119,7 @@
   "caliber": "25",
   "duration": "30",
   "regional": true,
-  "imageVersion": 1797881077197,
+  "imageVersion": 1798099667457,
   "image": "bilder/406.webp"
  },
  {
@@ -308,7 +325,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "regional": true,
-  "imageVersion": 1797881053642,
+  "imageVersion": 1798101491979,
   "image": "bilder/422.webp"
  },
  {
@@ -510,13 +527,13 @@
   "category": "Fontäne",
   "class": "F2",
   "maker": "Lesli",
-  "price": 7.99,
+  "price": 8.99,
   "oldPrice": null,
   "currentSeason": true,
   "duration": "85",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797797391449,
+  "imageVersion": 1798044176145,
   "image": "bilder/3206.webp"
  },
  {
@@ -546,7 +563,7 @@
   "duration": "25",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797880556342,
+  "imageVersion": 1798099849499,
   "image": "bilder/3341.webp"
  },
  {
@@ -1061,6 +1078,23 @@
   "regional": true,
   "imageVersion": 1797795500677,
   "image": "bilder/881.webp"
+ },
+ {
+  "id": 3537,
+  "name": "Zodiac",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Riakeo",
+  "price": 59.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 48,
+  "caliber": "30",
+  "duration": "20",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798101434273,
+  "image": "bilder/3537.webp"
  },
  {
   "id": 3197,

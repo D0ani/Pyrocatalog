@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-23T12:21Z",
+ "updated": "2026-12-24T12:34Z",
  "stores": [
   {
    "key": "action",
@@ -31,6 +31,13 @@ window.PYRO_META = {
    "season": "2026/27",
    "currentSeason": true,
    "count": 8
+  },
+  {
+   "key": "budni",
+   "name": "Budni",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 19
   },
   {
    "key": "centershop",
@@ -155,7 +162,7 @@ window.PYRO_META = {
    "name": "Netto",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 72
+   "count": 74
   },
   {
    "key": "netto-scottie",
@@ -214,6 +221,13 @@ window.PYRO_META = {
    "count": 29
   },
   {
+   "key": "stolz",
+   "name": "Stolz",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 31
+  },
+  {
    "key": "thomas-philipps",
    "name": "Thomas Philipps",
    "season": "2026/27",
@@ -246,7 +260,7 @@ window.PYRO_META = {
    "name": "Wreesmann",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 83
+   "count": 72
   },
   {
    "key": "zimmermann",

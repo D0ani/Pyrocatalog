@@ -63,7 +63,7 @@
   "shots": 26,
   "caliber": "25",
   "duration": "30",
-  "imageVersion": 1797150174406,
+  "imageVersion": 1798099662416,
   "image": "bilder/1925.webp"
  },
  {
