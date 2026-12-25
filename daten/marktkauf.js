@@ -273,7 +273,7 @@
   "shots": 62,
   "caliber": "20",
   "duration": "55",
-  "imageVersion": 1797771389366,
+  "imageVersion": 1798124718479,
   "image": "bilder/2990.webp"
  },
  {
@@ -450,7 +450,7 @@
   "shots": 48,
   "caliber": "20",
   "duration": "45",
-  "imageVersion": 1797771402994,
+  "imageVersion": 1798124566782,
   "image": "bilder/2991.webp"
  },
  {
@@ -538,7 +538,7 @@
   "currentSeason": true,
   "shots": 1,
   "caliber": "30",
-  "imageVersion": 1797772131094,
+  "imageVersion": 1798125546410,
   "image": "bilder/2999.webp"
  },
  {

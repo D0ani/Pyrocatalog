@@ -103,7 +103,7 @@
   "caliber": "25",
   "duration": "65",
   "regional": true,
-  "imageVersion": 1797880958729,
+  "imageVersion": 1798125388918,
   "image": "bilder/677.webp"
  },
  {
@@ -196,7 +196,7 @@
   "caliber": "18",
   "duration": "30",
   "regional": true,
-  "imageVersion": 1797880764741,
+  "imageVersion": 1798125015206,
   "image": "bilder/405.webp"
  },
  {
@@ -312,7 +312,7 @@
   "caliber": "20",
   "duration": "118",
   "regional": true,
-  "imageVersion": 1797880730870,
+  "imageVersion": 1798124823034,
   "image": "bilder/404.webp"
  },
  {
@@ -345,6 +345,20 @@
   "image": "bilder/855.webp"
  },
  {
+  "id": 3538,
+  "name": "Fire Friends",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798123181488,
+  "image": "bilder/3538.webp"
+ },
+ {
   "id": 675,
   "name": "Full Speed",
   "category": "Batterie",
@@ -357,7 +371,7 @@
   "caliber": "11",
   "duration": "45",
   "regional": true,
-  "imageVersion": 1797880751514,
+  "imageVersion": 1798124912533,
   "image": "bilder/675.webp"
  },
  {
@@ -388,6 +402,23 @@
   "regional": true,
   "imageVersion": 1797874641970,
   "image": "bilder/381.webp"
+ },
+ {
+  "id": 3539,
+  "name": "Gloomfire",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 19.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 152,
+  "caliber": "18",
+  "duration": "100",
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798125938200,
+  "image": "bilder/3539.webp"
  },
  {
   "id": 397,
@@ -472,6 +503,20 @@
   "image": "bilder/3209.webp"
  },
  {
+  "id": 3541,
+  "name": "Hollenrohr",
+  "category": "Bombenrohr",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 9.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798125944945,
+  "image": "bilder/3541.webp"
+ },
+ {
   "id": 3335,
   "name": "Ion Aplha",
   "category": "Batterie",
@@ -485,7 +530,7 @@
   "duration": "25",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797875749427,
+  "imageVersion": 1798123925215,
   "image": "bilder/3335.webp"
  },
  {
@@ -501,7 +546,7 @@
   "caliber": "22",
   "duration": "45",
   "regional": true,
-  "imageVersion": 1797880818456,
+  "imageVersion": 1798125310889,
   "image": "bilder/411.webp"
  },
  {
@@ -589,7 +634,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "regional": true,
-  "imageVersion": 1797875818249,
+  "imageVersion": 1798124194770,
   "image": "bilder/884.webp"
  },
  {
@@ -639,7 +684,7 @@
   "duration": "55",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797880604973,
+  "imageVersion": 1798124712289,
   "image": "bilder/3342.webp"
  },
  {
@@ -655,8 +700,21 @@
   "caliber": "20",
   "duration": "20",
   "regional": true,
-  "imageVersion": 1797880805825,
+  "imageVersion": 1798125153332,
   "image": "bilder/409.webp"
+ },
+ {
+  "id": 416,
+  "name": "Nightlight Mix",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 12.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1798125650408,
+  "image": "bilder/416.webp"
  },
  {
   "id": 682,
@@ -733,6 +791,19 @@
   "image": "bilder/856.webp"
  },
  {
+  "id": 3542,
+  "name": "Riesen Kanonenschlage",
+  "category": "Knallkörper",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 3.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1798125869503,
+  "image": "bilder/3542.webp"
+ },
+ {
   "id": 396,
   "name": "Rocket Rush",
   "category": "Raketen",
@@ -800,7 +871,7 @@
   "shots": 18,
   "caliber": "29",
   "duration": "40",
-  "imageVersion": 1797875690660,
+  "imageVersion": 1798124050895,
   "image": "bilder/385.webp"
  },
  {
@@ -879,6 +950,19 @@
   "image": "bilder/399.webp"
  },
  {
+  "id": 679,
+  "name": "Special Finals",
+  "category": "Sonstiges",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 19.99,
+  "oldPrice": 24.99,
+  "currentSeason": true,
+  "regional": true,
+  "imageVersion": 1798124171062,
+  "image": "bilder/679.webp"
+ },
+ {
   "id": 3340,
   "name": "Star Giant",
   "category": "Batterie",
@@ -892,8 +976,23 @@
   "duration": "45",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797880498708,
+  "imageVersion": 1798124561061,
   "image": "bilder/3340.webp"
+ },
+ {
+  "id": 3540,
+  "name": "Super 6",
+  "category": "Sortiment",
+  "class": "F2",
+  "maker": "Comet",
+  "price": 29.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 44,
+  "isNew": true,
+  "regional": true,
+  "imageVersion": 1798125942238,
+  "image": "bilder/3540.webp"
  },
  {
   "id": 410,
@@ -999,7 +1098,7 @@
   "duration": "40",
   "isNew": true,
   "regional": true,
-  "imageVersion": 1797875747287,
+  "imageVersion": 1798124008375,
   "image": "bilder/3336.webp"
  },
  {

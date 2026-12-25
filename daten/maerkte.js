@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-24T12:34Z",
+ "updated": "2026-12-25T12:15Z",
  "stores": [
   {
    "key": "action",
@@ -162,7 +162,7 @@ window.PYRO_META = {
    "name": "Netto",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 74
+   "count": 81
   },
   {
    "key": "netto-scottie",
