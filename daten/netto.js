@@ -248,6 +248,18 @@
   "image": "bilder/3334.webp"
  },
  {
+  "id": 419,
+  "name": "China Boller D",
+  "category": "Knallkörper",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 7.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "imageVersion": 1798269337143,
+  "image": "bilder/419.webp"
+ },
+ {
   "id": 859,
   "name": "Classic Hits",
   "category": "Sortiment",

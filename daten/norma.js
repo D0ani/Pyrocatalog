@@ -1129,6 +1129,21 @@
   "image": "bilder/2720.webp"
  },
  {
+  "id": 369,
+  "name": "Riders in the sky",
+  "category": "Verbund",
+  "class": "F2",
+  "maker": "Nico",
+  "price": 34.99,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 146,
+  "caliber": "20",
+  "duration": "80",
+  "imageVersion": 1798230706418,
+  "image": "bilder/369.webp"
+ },
+ {
   "id": 364,
   "name": "Rising Fire",
   "category": "Batterie",

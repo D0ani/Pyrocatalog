@@ -11,7 +11,7 @@
   "currentSeason": true,
   "shots": 48,
   "duration": "120",
-  "imageVersion": 1797770200727,
+  "imageVersion": 1798222955230,
   "image": "bilder/610.webp"
  },
  {
@@ -25,7 +25,7 @@
   "currentSeason": true,
   "shots": 109,
   "duration": "62",
-  "imageVersion": 1797770273511,
+  "imageVersion": 1798228031336,
   "image": "bilder/1525.webp"
  },
  {
@@ -38,7 +38,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "5",
-  "imageVersion": 1797770042155,
+  "imageVersion": 1798222827747,
   "image": "bilder/1516.webp"
  },
  {
@@ -53,7 +53,7 @@
   "shots": 20,
   "caliber": "30",
   "duration": "25",
-  "imageVersion": 1797770182743,
+  "imageVersion": 1798222939101,
   "image": "bilder/606.webp"
  },
  {
@@ -65,7 +65,7 @@
   "price": 14.99,
   "oldPrice": 14.95,
   "currentSeason": true,
-  "imageVersion": 1797770050962,
+  "imageVersion": 1798222854256,
   "image": "bilder/620.webp"
  },
  {
@@ -81,7 +81,7 @@
   "caliber": "30",
   "duration": "110",
   "regional": true,
-  "imageVersion": 1797770263236,
+  "imageVersion": 1798223005098,
   "image": "bilder/1524.webp"
  },
  {
@@ -97,7 +97,7 @@
   "caliber": "30",
   "duration": "20",
   "regional": true,
-  "imageVersion": 1797770280097,
+  "imageVersion": 1798223018554,
   "image": "bilder/1526.webp"
  },
  {
@@ -112,7 +112,7 @@
   "shots": 100,
   "caliber": "11",
   "duration": "30",
-  "imageVersion": 1797770014871,
+  "imageVersion": 1798222805423,
   "image": "bilder/611.webp"
  },
  {
@@ -127,7 +127,7 @@
   "shots": 106,
   "caliber": "20",
   "duration": "59",
-  "imageVersion": 1797770094218,
+  "imageVersion": 1798222869576,
   "image": "bilder/1517.webp"
  },
  {
@@ -141,7 +141,7 @@
   "currentSeason": true,
   "shots": 25,
   "duration": "19",
-  "imageVersion": 1797770031699,
+  "imageVersion": 1798222814542,
   "image": "bilder/615.webp"
  },
  {
@@ -156,7 +156,7 @@
   "shots": 144,
   "caliber": "25",
   "duration": "90",
-  "imageVersion": 1797770244544,
+  "imageVersion": 1798222989923,
   "image": "bilder/607.webp"
  },
  {
@@ -172,7 +172,7 @@
   "caliber": "30",
   "duration": "40",
   "regional": true,
-  "imageVersion": 1797770287814,
+  "imageVersion": 1798223025123,
   "image": "bilder/1527.webp"
  },
  {
@@ -187,7 +187,7 @@
   "shots": 50,
   "caliber": "20",
   "duration": "40",
-  "imageVersion": 1797770150782,
+  "imageVersion": 1798222918335,
   "image": "bilder/1521.webp"
  },
  {
@@ -199,7 +199,7 @@
   "price": 1.99,
   "oldPrice": null,
   "currentSeason": true,
-  "imageVersion": 1797770059425,
+  "imageVersion": 1798222839460,
   "image": "bilder/622.webp"
  },
  {
@@ -214,7 +214,7 @@
   "shots": 36,
   "caliber": "20",
   "duration": "26",
-  "imageVersion": 1797770131929,
+  "imageVersion": 1798222902590,
   "image": "bilder/1520.webp"
  },
  {
@@ -226,8 +226,23 @@
   "price": 16.99,
   "oldPrice": 16.95,
   "currentSeason": true,
-  "imageVersion": 1797770124065,
+  "imageVersion": 1798222894536,
   "image": "bilder/617.webp"
+ },
+ {
+  "id": 1515,
+  "name": "Powder King",
+  "category": "Batterie",
+  "class": "F2",
+  "maker": "Lesli",
+  "price": 7.77,
+  "oldPrice": null,
+  "currentSeason": true,
+  "shots": 36,
+  "caliber": "14",
+  "duration": "17",
+  "imageVersion": 1798222784257,
+  "image": "bilder/1515.webp"
  },
  {
   "id": 1523,
@@ -241,7 +256,7 @@
   "shots": 144,
   "caliber": "25",
   "duration": "90",
-  "imageVersion": 1797770252101,
+  "imageVersion": 1798222998294,
   "image": "bilder/1523.webp"
  },
  {
@@ -256,7 +271,7 @@
   "shots": 72,
   "caliber": "20",
   "duration": "87",
-  "imageVersion": 1797770191156,
+  "imageVersion": 1798222946880,
   "image": "bilder/604.webp"
  },
  {
@@ -271,7 +286,7 @@
   "shots": 9,
   "caliber": "16",
   "duration": "12",
-  "imageVersion": 1797770022626,
+  "imageVersion": 1798228058542,
   "image": "bilder/1359.webp"
  },
  {
@@ -284,7 +299,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "2",
-  "imageVersion": 1797770111962,
+  "imageVersion": 1798222885648,
   "image": "bilder/1519.webp"
  },
  {
@@ -298,7 +313,7 @@
   "currentSeason": true,
   "caliber": "30",
   "duration": "5",
-  "imageVersion": 1797770106572,
+  "imageVersion": 1798222879580,
   "image": "bilder/1518.webp"
  },
  {
@@ -311,7 +326,7 @@
   "oldPrice": null,
   "currentSeason": true,
   "duration": "22",
-  "imageVersion": 1797770073771,
+  "imageVersion": 1798222846826,
   "image": "bilder/613.webp"
  },
  {
@@ -326,7 +341,7 @@
   "shots": 36,
   "caliber": "20",
   "duration": "23",
-  "imageVersion": 1797770208725,
+  "imageVersion": 1798222965633,
   "image": "bilder/1522.webp"
  },
  {
@@ -339,7 +354,7 @@
   "oldPrice": 14.95,
   "currentSeason": true,
   "duration": "55",
-  "imageVersion": 1797770173415,
+  "imageVersion": 1798222929886,
   "image": "bilder/618.webp"
  },
  {
@@ -354,7 +369,7 @@
   "shots": 252,
   "caliber": "14",
   "duration": "115",
-  "imageVersion": 1797770141677,
+  "imageVersion": 1798222910640,
   "image": "bilder/603.webp"
  }
 ];

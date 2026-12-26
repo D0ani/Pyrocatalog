@@ -2,7 +2,7 @@
 window.PYRO_META = {
  "season": "2026/27",
  "source": "https://discounterfeuerwerk.de/",
- "updated": "2026-12-25T12:15Z",
+ "updated": "2026-12-26T11:49Z",
  "stores": [
   {
    "key": "action",
@@ -47,18 +47,39 @@ window.PYRO_META = {
    "count": 146
   },
   {
-   "key": "edeka",
-   "name": "Edeka",
-   "season": "2025/26",
-   "currentSeason": false,
-   "count": 24
-  },
-  {
-   "key": "famila",
-   "name": "Famila",
+   "key": "combi",
+   "name": "Combi",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 32
+   "count": 19
+  },
+  {
+   "key": "edeka-e-center",
+   "name": "Edeka E-Center",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 45
+  },
+  {
+   "key": "edeka-foodservice",
+   "name": "Edeka Foodservice",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 14
+  },
+  {
+   "key": "edeka-markt",
+   "name": "Edeka Markt",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 29
+  },
+  {
+   "key": "famila-nordwest",
+   "name": "Famila Nordwest",
+   "season": "2026/27",
+   "currentSeason": true,
+   "count": 40
   },
   {
    "key": "globus-baumarkt",
@@ -162,7 +183,7 @@ window.PYRO_META = {
    "name": "Netto",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 81
+   "count": 82
   },
   {
    "key": "netto-scottie",
@@ -176,7 +197,7 @@ window.PYRO_META = {
    "name": "Norma",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 118
+   "count": 119
   },
   {
    "key": "penny",
@@ -211,7 +232,7 @@ window.PYRO_META = {
    "name": "Sonderpreis Baumarkt",
    "season": "2026/27",
    "currentSeason": true,
-   "count": 25
+   "count": 26
   },
   {
    "key": "sopo-markt",
